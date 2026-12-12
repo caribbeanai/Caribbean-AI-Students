@@ -1,6 +1,10 @@
-# High school AI curriculum
+# The Caribbean AI Classroom
 
-**Curriculum developed by Adrian Dunkley.**
+A high school curriculum for the Caribbean and Latin America
+
+**Adrian Dunkley**
+
+[<img src="media/caribbean-ai-classroom.webp" alt="The Caribbean AI Classroom book cover, illustrated with a Caribbean harbour and hills at dusk" width="300">](media/caribbean-ai-classroom.webp)
 
 A timetable tells a pupil when a ferry is due. A delay model estimates when it may arrive. Start with that difference. By sixth form, pupils can test a model on a new site and explain who should review its mistakes.
 
