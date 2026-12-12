@@ -22,7 +22,7 @@ Accept equally valid reasoning supported by the case evidence. See the [project 
 
 1. **2 marks.** Weights 1/4 and 3/4 [1 each].
 2. **3 marks.** 8 [1], B meets both limits [1], A fails language 2 [1].
-3. **5 marks.** Scope of sources [1], citation or evidence field [1], item with an absent fact [1], specific referral [1], fresh matched bilingual items reviewed by local readers [1].
+3. **5 marks.** Use F13 only [1], cite the time or pier for a supported item [1], ask for the absent fare [1], refer to the ferry desk [1], both languages match and local reviewer checks terms and meaning [1].
 
 ### Quiz · 5 marks
 

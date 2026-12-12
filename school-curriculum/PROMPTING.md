@@ -1,6 +1,6 @@
 # Write a prompt you can check
 
-A hotel in the Jamaica classroom exercise has a one-line shuttle notice. A detailed prompt helps only if the resulting answer stays within that line. Pupils first underline the details to preserve. Then they compare the generated reply against the original.
+A Jamaican hotel gives guests a shuttle time and gate. Ask the class to underline both before drafting a prompt. When the reply comes back, check the two details against the notice and send any unanswered question to reception.
 
 ## Work from a dated notice
 
@@ -13,7 +13,7 @@ Compare two prepared answers.
 1. “The shuttle leaves the west gate at 14:30. Ask reception about accessible transport. Source J17, 6 July.”
 2. “The shuttle leaves the west gate at 14:30. A wheelchair seat is guaranteed. Source J17, 6 July.”
 
-Both reproduce the time and gate. Only the first follows the instruction about access. Circle the unsupported guarantee in the second. Tell reception what a real traveller still needs to ask.
+Both replies give the right time and gate. Circle the guarantee in the second reply and check whether J17 gives that assurance. Tell reception what a real traveller still needs to ask.
 
 For a Spanish-medium practice group, give a local reader both versions. Check place, time and the referral before using it for marking.
 

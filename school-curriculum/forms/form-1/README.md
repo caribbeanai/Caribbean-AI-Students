@@ -1,10 +1,10 @@
 # Form 1
 
-11–12 years, indicative · 13 teaching hours · CCSLC foundations
+11–12 years, indicative · 13 core unit hours · CCSLC foundations
 
 Classify a rule, research an AI milestone and read a small table. One 50-minute class exercise each week. Show dates and units before students make a claim.
 
-[Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
+[36-week plan](YEAR-PLAN.md) · [Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
@@ -34,11 +34,13 @@ Read short extracts from Turing’s paper (1950) and the Dartmouth proposal (195
 
 A blank rain gauge entry means the amount is unknown. Zero means someone made a reading and observed no rain. Count the values used in the calculation and show how many records were missing.
 
-The mean adds readings and divides by the number observed. The median is the middle after sorting. For an even count, average the two middle readings. An unusually wet day can move the mean more than the median. A coastal sample gives little evidence about a hillside.
+The mean adds the readings and divides by the number measured. For 0, 2 and a blank, divide 2 by 2. The zero counts. Leave the blank out. The median is the middle after sorting. For an even count, average the two middle readings. An unusually wet day can move the mean more than the median. A coastal sample gives little evidence about a hillside.
 
 **Board demonstration.** Use 2, 4, 6, 8 and 25 mm. The mean is 9 mm and the median is 6 mm. Remove 25 only to illustrate its influence. Ask whether there is evidence of a recording error before dropping it from a real analysis.
 
 **Check for understanding.** Correct calculations can still support a weak claim. Mark the chart and its population separately.
+
+![Diagram for Rain records that leave out a hillside](../../diagrams/read-the-gauge.png)
 
 **Homework.** Draw a seven-day table for an approved weather source or the class practice readings. Label the location and measurement units, and mark gaps with a reason where one is known.
 

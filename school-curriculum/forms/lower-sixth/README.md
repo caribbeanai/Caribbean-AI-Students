@@ -1,10 +1,10 @@
 # Lower sixth
 
-16–17 years, indicative · 60 teaching hours · CAPE-aligned study
+16–17 years, indicative · 60 core unit hours · CAPE-aligned study
 
 Trace a neural network, quantify uncertainty and evaluate on a reserved group. Use a small coding bridge if students arrive from another pathway. Include a written explanation of uncertainty alongside code output.
 
-[Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
+[36-week plan](YEAR-PLAN.md) · [Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
@@ -41,6 +41,8 @@ A confidence interval gives a range under a sampling method. The class uses the 
 **Board demonstration.** Among 100 trips, 10 contain an event. A detector catches 8 and falsely flags 9 normal trips. Recall is 8/10; probability of event given a flag is 8/17. Write out the four cell counts before finding either.
 
 **Check for understanding.** Keep the conditional event on the correct side of “given”. Do not round intermediate values before computing the interval.
+
+![Diagram for Use a base rate before trusting an alert](../../diagrams/wilson-by-hand.png)
 
 **Homework.** Compare the Wilson intervals for 4/5 and 40/50. Explain to a harbour officer why equal estimates can justify different confidence in the result.
 

@@ -8,7 +8,7 @@ Accept equally valid reasoning supported by the case evidence. See the [project 
 
 1. **2 marks.** 12/20 [1] = 60% [1].
 2. **3 marks.** 4 × 4 over 4 × 5 [1] gives 80% [1]; trips may share vessel conditions [1].
-3. **5 marks.** Keep night route separate or manual until tested [1], gathers labelled night events [1], named owner [1], two consecutive batches below 70% [1], suspension, reversion or explicit review action [1].
+3. **5 marks.** 6/10=60% and 5/8=62.5% [1]. Two consecutive batches below 70% start review [1]. Name a supervisor [1], keep night route separate or manual [1] and gather labelled night events before expansion [1].
 
 ### Quiz · 5 marks
 

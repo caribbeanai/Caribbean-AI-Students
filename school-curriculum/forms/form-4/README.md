@@ -1,10 +1,10 @@
 # Form 4
 
-14–15 years, indicative · 44 teaching hours · CSEC-aligned preparation
+14–15 years, indicative · 44 core unit hours · CSEC-aligned preparation
 
 Frame a labelled decision, inspect missingness and test a model against a baseline. Pair spreadsheet and code routes. Ask every student to show the split before grading model accuracy.
 
-[Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
+[36-week plan](YEAR-PLAN.md) · [Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
@@ -52,11 +52,13 @@ A scatterplot shows paired observations. Correlation describes a pattern in the 
 
 For a one-feature classifier, find the average feature for each labelled training group. Assign a new row to the closest group average. The boundary is halfway between the averages. This is one classroom method with clear limits on what a single feature can decide.
 
-Hold out the test batch first. Use the same test rows to compare the classifier and a majority-class baseline. Examples from one batch should stay together when conditions within a batch are alike.
+Hold out the test batch first. Use the same test rows for both methods. The majority-class baseline predicts the most frequent training label for every test row. Examples from one batch should stay together when conditions within a batch are alike.
 
 **Board demonstration.** Use healthy training scores of 2 and 4 and damage scores of 8 and 10. The group averages are 3 and 9. A new score of 7 is closer to 9. Decide the tie rule before the test is opened.
 
 **Check for understanding.** Test evidence should guide a later design decision, with a new reserved set for final reporting.
+
+![Diagram for A baseline for inspecting plant leaves](../../diagrams/train-and-test.png)
 
 **Homework.** Use a supplied dataset or the workbook tab to compare a nearest-mean rule with an always-majority rule. Give a scenario in which a picture may not be safe to classify.
 

@@ -1,10 +1,10 @@
 # Form 5
 
-15–16 years, indicative · 46 teaching hours · CSEC-aligned school investigation
+15–16 years, indicative · 46 core unit hours · CSEC-aligned school investigation
 
 Audit errors by group, verify a generative answer and submit an individual investigation. Run the written practice under class time limits. Give authentic CXC instructions separately if the school uses any work for an official assessment.
 
-[Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
+[36-week plan](YEAR-PLAN.md) · [Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 

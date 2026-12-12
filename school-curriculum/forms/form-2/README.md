@@ -1,10 +1,10 @@
 # Form 2
 
-12–13 years, indicative · 15 teaching hours · CCSLC foundations
+12–13 years, indicative · 15 core unit hours · CCSLC foundations
 
 Trace a sensor rule, test the result and write a source-bound prompt. Use one week on new test examples and one on noticing what changes when a source is missing.
 
-[Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
+[36-week plan](YEAR-PLAN.md) · [Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
@@ -30,15 +30,17 @@ A label records what the example should be called. Keep new examples aside until
 
 7 teaching hours · Jamaica hospitality and guest notices
 
-**Learning objective.** Write a source-bound prompt and correct a generated claim using a dated notice.
+**Learning objective.** Write a prompt that tells AI which notice to use. Correct a generated claim against that notice.
 
-A generative system produces text from learned patterns and the supplied context. A fluent sentence can introduce an unsupported time, place or phone number. A source-bound prompt tells it what evidence to use and what to say when that evidence runs out.
+A generative system produces text from learned patterns and the supplied context. A fluent sentence can introduce an unsupported time, place or phone number. Tell the system exactly which notice to use. Give it words to use if a fact is missing.
 
 Name the job, set the boundary, prescribe the output and decide how to verify it. For this activity use a teacher-prepared answer. Ask a pupil to underline the exact notice sentence supporting each claim.
 
 **Board demonstration.** Notice: “Breakfast starts at 07:00. Ask reception about dietary options.” Ask for a two-line summary using only the notice and an “ask reception” response when the fact is absent. Show why adding a menu would need a separate source.
 
 **Check for understanding.** Pupils may treat a generated citation as proof. Ask them to open or locate the evidence itself.
+
+![Diagram for Can the hotel publish this answer?](../../diagrams/check-the-notice.png)
 
 **Homework.** Find a public schedule or use J17. Write a fresh prompt, annotate two claims against the source and mark one question the source cannot answer. Keep the source date.
 

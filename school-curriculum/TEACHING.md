@@ -4,9 +4,9 @@ Curriculum developed by Adrian Dunkley for the Caribbean and Latin America.
 
 ## Place a class
 
-Use the form guides as a starting point. Give entrants one published notice to check, a four-row table to interpret and a simple rule to trace. For Form 4, ask for a percentage with its denominator and one spreadsheet calculation. For sixth form, add a small confusion matrix and a Python loop or spreadsheet equivalent. Offer a bridge lesson if a prerequisite is missing. The suggested age bands in the [course index](README.md) describe placement, and schools can adjust for local calendars, work already completed and language of instruction.
+Start with the skills pupils need to show. Use the form guides to choose a starting week. Give entrants one published notice to check, a four-row table to interpret and a simple rule to trace. For Form 4, ask for a percentage with its denominator and one spreadsheet calculation. For sixth form, add a small confusion matrix and a Python loop or spreadsheet equivalent. Offer a bridge lesson if a prerequisite is missing. The suggested age bands in the [course index](README.md) describe placement, and schools can adjust for local calendars, work already completed and language of instruction.
 
-Plan three hours a week where the timetable allows. The [form index](README.md#forms) lists proposed teaching hours across the seven forms. Allocate about an hour to explanation and demonstration, an hour to coached practice and an hour to independent evidence or project feedback. The teacher can spread a unit over several periods. Reserve at least one later lesson for retrieval and revision, even if the class has moved to another topic.
+Use the [36-week plans](YEAR-PLANS.md) to put the year on your calendar. Forms 1 to 3 and the optional extension use two hours a week. Forms 4 to 5 and sixth form use three. In either timetable, teach one worked example, give pupils another to solve with feedback, then check a fresh example individually. Use one of the last two weeks each term to act on feedback and the other to check what pupils can do. If a closure cuts time, combine practice slots and keep the independent check.
 
 ## Run a lesson, then check what transferred
 
@@ -18,15 +18,15 @@ Plan three hours a week where the timetable allows. The [form index](README.md#f
 | Respond | Use the exit response to choose one correction for the next class. Tell pupils which choice needs revision and give them time to make it. |
 | Return | Reuse the same method in a different sector the following week. Ask pupils to explain what changes and what procedure transfers. |
 
-The schedule uses spaced practice, worked examples, retrieval and feedback followed by revision. [IES/WWC practice guide](https://ies.ed.gov/ncee/WWC/PracticeGuide/1) · [EEF feedback guidance](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback) · [UNESCO student AI competencies](https://www.unesco.org/en/articles/ai-competency-framework-students)
+Ask a pupil to solve a fresh example before opening the notes. Return to the same skill a week later in a different setting. Give feedback they can act on, then check their next answer. [IES/WWC practice guide](https://ies.ed.gov/ncee/WWC/PracticeGuide/1) · [EEF feedback guidance](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback) · [UNESCO student AI competencies](https://www.unesco.org/en/articles/ai-competency-framework-students)
 
-### A worked 50-minute class
+### A 50-minute lesson on leaf inspection
 
 For Form 4 Unit 9, ask the class to recall which examples should be kept aside (5 min). Work the two group averages on the board with the demonstration data (10 min). Assign pupils to sort the sealed test batch, first by hand and then by the notebook if devices are available (15 min). Compare nearest-mean and majority scores on identical rows (8 min). Each pupil classifies a fresh row and explains why one batch cannot settle the question (7 min). Collect the answer slip and start the next lesson with a new lighting condition (5 min). If pupils open the test before setting the rule, give them a fresh sealed batch and ask them to explain why.
 
 ## Assess and mark
 
-Use the 10-mark worksheets for evidence along the way, five-mark quizzes for a short check and the 20-mark form paper at the end. Keys allocate marks to specific evidence. In a calculation item, carry an earlier arithmetic error forward where the subsequent method is sound and the final conclusion remains consistent with the pupil's figures. Award an equivalent procedure when it answers the question. Where pupils recommend different defensible actions, score the reasoning, evidence and named owner. Revisit a skill if the pupil cannot repeat it on a fresh example.
+Use the 10-mark worksheets during the units and five-mark quizzes for short checks. Use the 20-mark form paper in the final term. Keys allocate marks to specific evidence. In a calculation item, carry an earlier arithmetic error forward where the subsequent method is sound and the final conclusion remains consistent with the pupil's figures. Award an equivalent procedure when it answers the question. Where pupils recommend different defensible actions, score the reasoning, evidence and named owner. Revisit a skill if the pupil cannot repeat it on a fresh example.
 
 The proposed course weights are below. A school's formal examination rules govern any work it submits for recognized qualifications. Use current CXC rules for disclosures and assessment. [CXC AI assessment guidance](https://www.cxc.org/ai-standards-and-guidelines/)
 
@@ -67,4 +67,4 @@ Accept a marked-up graph and a traced rule at Form 1 when those show the target 
 4. Keep the lesson working with no student account. Use cards, printed notebooks, prepared model outputs and a teacher-run computer. In group work, rotate who controls the device. Give each pupil a short independent check.
 5. Keep pupil records, private chats, faces and identifying details out of public tools. Record whether a question can be answered by the source and tell pupils how to report a harmful response. Use an approved adult or school route for review. [UNICEF guidance on AI and children](https://www.unicef.org/innocenti/reports/policy-guidance-ai-children)
 
-When replacing a context, preserve the learning objective and scoring demand. For instance, exchange a ferry notice in Saint Lucia for a bus notice in Panama while keeping the same three fields to verify and the same deliberately absent fact.
+When you change the setting, keep the goal, difficulty and evidence required for each mark. For instance, exchange a ferry notice in Saint Lucia for a bus notice in Panama while keeping the same three fields to verify and the same deliberately absent fact.

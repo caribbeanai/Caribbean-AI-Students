@@ -1,10 +1,10 @@
 # Upper sixth
 
-17–18 years, indicative · 60 teaching hours · CAPE-aligned capstone
+17–18 years, indicative · 60 core unit hours · CAPE-aligned capstone
 
 Audit fairness, compute toy attention and defend a bounded release decision. Allow local industry projects with public or practice data. Give the hardest comparison or limitation part of the oral defence.
 
-[Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
+[36-week plan](YEAR-PLAN.md) · [Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 

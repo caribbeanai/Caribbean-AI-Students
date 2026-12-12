@@ -1,6 +1,6 @@
 # Regional classroom cases
 
-Every row supplies a setting, a piece of evidence and a task or a check for class. The figures and operating details are illustrative. The coverage uses the UN M49 Caribbean group, includes CARICOM members and associates outside that group, lists Bonaire, Sint Eustatius and Saba separately and adds mainland Latin American comparators. The list is for classroom coverage. [UN M49](https://unstats.un.org/unsd/methodology/m49/overview/) · [CARICOM members and associates](https://caricom.org/member-states-and-associate-members/)
+Start with a decision pupils can picture. A port supervisor checks a late sailing. A museum guide confirms a tour time. Pick a row, check the [local adaptation guide](TEACHING.md#adapt-the-material-locally), and keep the data and scoring consistent when you change the setting. The figures and operating details are for classroom practice. The index covers the UN Caribbean grouping and CARICOM, lists Bonaire, Sint Eustatius and Saba separately and adds mainland Latin American examples. [UN M49](https://unstats.un.org/unsd/methodology/m49/overview/) · [CARICOM members and associates](https://caricom.org/member-states-and-associate-members/)
 
 | Place | Sector | Unit | Mini-case |
 |---|---|---:|---|
@@ -50,4 +50,4 @@ Every row supplies a setting, a piece of evidence and a task or a check for clas
 | Argentina | Public information | 17 | A bilingual question set contains an absent bus time. Require a named official source and compare wrong answers with proper referrals. |
 | Honduras | Caribbean port operations | 7 | A practice desk has queue counts before dispatch and signed records after delivery. Choose a late-trip label, then exclude fields the desk cannot see before making its call. |
 | Nicaragua | Caribbean weather records | 2 | A practice coastal gauge records 0, 5 and 13 mm and misses one day. Show which are observations, plot the recorded totals and explain the missing-day gap. |
-| Venezuela | Caribbean coastal logistics | 18 | A practice port trial improves overall while a small night-shift batch loses accuracy. Require a separate night test and a human fallback before extending the pilot. |
+| Venezuela | Caribbean coastal logistics | 18 | The pooled result improves in a practice port trial while a small night-shift batch loses accuracy. Require a separate night test and a human fallback before extending the pilot. |

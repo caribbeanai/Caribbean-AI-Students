@@ -1,10 +1,10 @@
 # Form 3
 
-13–14 years, indicative · 17 teaching hours · CCSLC bridge to CSEC
+13–14 years, indicative · 17 core unit hours · CCSLC bridge to CSEC
 
 Compare a simple baseline, check access and defend a local school project. Let pupils submit a recorded or live oral explanation under local access rules and use the same evidence criteria.
 
-[Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
+[36-week plan](YEAR-PLAN.md) · [Student workbook and practice exam (PDF)](student-workbook.pdf) · [Quizzes](quizzes.md) · [Teacher marking key](marking-key.md)
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
@@ -21,6 +21,8 @@ Data minimisation starts with the decision. Ask for the smallest useful set of f
 **Board demonstration.** Show a sign-up asking for service zone, time slot, date of birth and a family photo. Keep the zone and time slot for the practice queue. Explain why a real delivery team might need a separate verified address at dispatch.
 
 **Check for understanding.** A low complaint count can hide lack of access. Ask which people can make a complaint in the first place.
+
+![Diagram for Who can request a water delivery?](../../diagrams/review-one-request.png)
 
 **Homework.** Audit a mock sign-up form for a school event. Mark keep, remove or ask later beside each field and explain one change for people with no internet connection.
 
