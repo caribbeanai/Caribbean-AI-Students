@@ -8,9 +8,17 @@ Run a vessel-level uncertainty check and write an operating agreement. Use this 
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
+[Weekly lesson visuals](../../visuals/beyond-cape.md) · [Print the visual guide (PDF)](../../visuals/beyond-cape.pdf)
+
 ## Unit 19. Review repeat trips after the pilot changes
 
 12 teaching hours · Bahamas and Barbados inter-island logistics practice
+
+![Bahamas and Barbados · repeat ferry trips. Stops are Group trips by vessel, Check weekly counts, Follow the review rule.](../../visuals/art/unit-19.webp)
+
+Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
+
+[Play the 3D GIF](../../visuals/art/unit-19.gif) · [Week 1 diagram](../../visuals/beyond-cape.md#week-1)
 
 **Learning objective.** Run a grouped bootstrap sensitivity check and specify a monitoring agreement beyond CAPE.
 

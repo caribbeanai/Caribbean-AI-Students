@@ -8,9 +8,17 @@ Compare a simple baseline, check access and defend a local school project. Let p
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
+[Weekly lesson visuals](../../visuals/form-3.md) · [Print the visual guide (PDF)](../../visuals/form-3.pdf)
+
 ## Unit 5. Who can request a water delivery?
 
 8 teaching hours · Saint Kitts and Nevis public service design
+
+![Saint Kitts and Nevis · water service. Stops are Make a request, Review the case, Arrange delivery.](../../visuals/art/unit-05.webp)
+
+The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
+
+[Play the 3D GIF](../../visuals/art/unit-05.gif) · [Week 1 diagram](../../visuals/form-3.md#week-1)
 
 **Learning objective.** Minimise data collection and test who can use each route to a service.
 
@@ -31,6 +39,12 @@ Data minimisation starts with the decision. Ask for the smallest useful set of f
 ## Unit 6. A van rule faces a road closure
 
 9 teaching hours · Saint Vincent and the Grenadines school transport practice
+
+![Saint Vincent and the Grenadines · school route. Stops are Trace the trip, Check the closed road, Ask a dispatcher.](../../visuals/art/unit-06.webp)
+
+The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
+
+[Play the 3D GIF](../../visuals/art/unit-06.gif) · [Week 13 diagram](../../visuals/form-3.md#week-13)
 
 **Learning objective.** Use a baseline on a new route scenario and defend a safe school pilot decision.
 

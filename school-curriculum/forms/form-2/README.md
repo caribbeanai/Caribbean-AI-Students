@@ -8,9 +8,17 @@ Trace a sensor rule, test the result and write a source-bound prompt. Use one we
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
+[Weekly lesson visuals](../../visuals/form-2.md) · [Print the visual guide (PDF)](../../visuals/form-2.pdf)
+
 ## Unit 3. A camera reads fruit under two lights
 
 8 teaching hours · Trinidad and Tobago food packing
+
+![Trinidad and Tobago · fruit packing. Stops are Keep the fruit fixed, Change the light, Compare flags.](../../visuals/art/unit-03.webp)
+
+Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
+
+[Play the 3D GIF](../../visuals/art/unit-03.gif) · [Week 1 diagram](../../visuals/form-2.md#week-1)
 
 **Learning objective.** Write a threshold rule, separate training and testing, and explain how light changes a recorded input.
 
@@ -29,6 +37,12 @@ A label records what the example should be called. Keep new examples aside until
 ## Unit 4. Can the hotel publish this answer?
 
 7 teaching hours · Jamaica hospitality and guest notices
+
+![Jamaica · hotel notice desk. Stops are Read the dated notice, Check the reply, Verify or refer.](../../visuals/art/unit-04.webp)
+
+Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
+
+[Play the 3D GIF](../../visuals/art/unit-04.gif) · [Week 13 diagram](../../visuals/form-2.md#week-13)
 
 **Learning objective.** Write a prompt that tells AI which notice to use. Correct a generated claim against that notice.
 

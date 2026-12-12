@@ -8,9 +8,17 @@ Classify a rule, research an AI milestone and read a small table. One 50-minute 
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
+[Weekly lesson visuals](../../visuals/form-1.md) · [Print the visual guide (PDF)](../../visuals/form-1.pdf)
+
 ## Unit 1. When a port timetable becomes a prediction
 
 5 teaching hours · Bahamas port operations
+
+![Bahamas · ferry dock. Stops are Ferry trip, Time records, Delay estimate.](../../visuals/art/unit-01.webp)
+
+Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
+
+[Play the 3D GIF](../../visuals/art/unit-01.gif) · [Week 1 diagram](../../visuals/form-1.md#week-1)
 
 **Learning objective.** Distinguish a fixed rule, an expert system and a prediction learned from examples.
 
@@ -29,6 +37,12 @@ Read short extracts from Turing’s paper (1950) and the Dartmouth proposal (195
 ## Unit 2. Rain records that leave out a hillside
 
 8 teaching hours · Dominica agricultural field records
+
+![Dominica · hillside rain gauge. Stops are Measure rain, Record a value, Plot the rows.](../../visuals/art/unit-02.webp)
+
+The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
+
+[Play the 3D GIF](../../visuals/art/unit-02.gif) · [Week 13 diagram](../../visuals/form-1.md#week-13)
 
 **Learning objective.** Compute a mean and median, plot observed readings and report what the sample misses.
 

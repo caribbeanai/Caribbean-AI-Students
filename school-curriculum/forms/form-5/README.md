@@ -8,9 +8,17 @@ Audit errors by group, verify a generative answer and submit an individual inves
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
+[Weekly lesson visuals](../../visuals/form-5.md) · [Print the visual guide (PDF)](../../visuals/form-5.pdf)
+
 ## Unit 10. When a service queue misses calls
 
 15 teaching hours · Haiti and Guadeloupe language service practice
+
+![Haiti and Guadeloupe · service calls. Stops are Take a call, Count the four outcomes, Review queues by group.](../../visuals/art/unit-10.webp)
+
+Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
+
+[Play the 3D GIF](../../visuals/art/unit-10.gif) · [Week 1 diagram](../../visuals/form-5.md#week-1)
 
 **Learning objective.** Calculate precision, recall and false-positive rate and evaluate a fairness difference.
 
@@ -32,6 +40,12 @@ Recall divides true positives by actual events. Precision divides true positives
 
 13 teaching hours · Dominican Republic and Curaçao visitor information
 
+![Dominican Republic and Curaçao · visitor notices. Stops are Open the dated notice, Compare both replies, Check the same fact.](../../visuals/art/unit-11.webp)
+
+The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
+
+[Play the 3D GIF](../../visuals/art/unit-11.gif) · [Week 13 diagram](../../visuals/form-5.md#week-13)
+
 **Learning objective.** Design a repeatable two-language prompt test with source attribution and an escalation rule.
 
 A useful test pack has questions that can be answered from a source and questions that must be referred. Give every answer a fixed label such as correct, unsupported or wrong. Keep the source version and prompt constant while changing one part of the method.
@@ -49,6 +63,12 @@ Fluent translation and factual fidelity are separate checks. A local reviewer ca
 ## Unit 12. A school investigation of water loss
 
 18 teaching hours · Barbados school facilities management
+
+![Barbados · school water loss. Stops are Read the school meter, Reserve the test period, Compare with the manual check.](../../visuals/art/unit-12.webp)
+
+Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
+
+[Play the 3D GIF](../../visuals/art/unit-12.gif) · [Week 25 diagram](../../visuals/form-5.md#week-25)
 
 **Learning objective.** Write a school-based investigation with a data sheet, signed-off baseline and individual defence.
 

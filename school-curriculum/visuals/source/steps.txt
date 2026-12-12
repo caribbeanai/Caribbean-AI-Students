@@ -1,0 +1,296 @@
+@form-1
+Published departure | Record actual arrival | Mark the observed delay
+Read visibility card | Apply the written rule | Send uncertain case for review
+Put trip delays on cards | Average earlier delays | Estimate the next delay
+Turing (1950) and Dartmouth (1956) | MYCIN in the 1970s | Transformer paper (2017)
+Read the gate rule | Find the closed gate | Ask who can make an exception
+Give Python a delay | Follow if or else | Write the branch taken
+Find the unknown visibility | Hand the case to the checker | Verify before giving advice
+Published time | Rule-based instruction | Estimate from earlier trips
+Add the late trip | Recalculate the mean | Compare estimates with the fixed timetable
+Draw a cargo case | Trace the rule in Belize | Rewrite the unclear instruction
+Check your first trace | Find the step you missed | Trace a fresh trip
+Read the new records | Classify the result | Cite the evidence you used
+Find date and place | Read the gauge value | Record the value in mm
+Measured zero | Measured rain | Blank means unknown
+Sort the readings | Locate the middle | Average two middle values if needed
+Add measured values | Count observed rows | Divide total by observed count
+Put days along the bottom | Mark rainfall heights in mm | Leave a gap for an unknown day
+Run the original cell | Edit one reading | Compare the two summaries
+Find the first tick | Compare the two scales | Describe the display change
+Find the coastal gauge | Mark the hillside gap | Limit the claim to the sample
+Copy date and value | Keep the missing cell blank | Count the measured rows
+Point to the chart | State one measured finding | Choose the next reading
+Pick the missed step | Correct your working | Try it on new readings
+Read the gauge rows | Plot values and a gap | Explain the missing reading
+Name a school decision | Draw who sees the result | Name the person who decides
+Choose sites and dates | Set the unit and gap symbol | Draft the blank sheet
+Mark rows as practice data | Enter the observations | Keep the unknown visible
+Choose the field to read | Apply the comparison rule | Record a trace for each row
+Match plotted values to rows | Label the axes and units | Write a caption from the data
+Keep the original rule | Record the fresh prediction | Compare with a separate answer
+Find an unmeasured condition | Mark the missing evidence | Plan what to measure next
+Gather question, rule and graph | Put them in reading order | Point to a correction
+Show the graph alone | Ask what the caption means | Rewrite one unclear sentence
+Read an unseen row | Explain the trace | Defend the decision with evidence
+Try the practice item | Find the reason for the error | Solve a comparable item
+Read a new route or gauge | Use the same method | Show your evidence
+@form-2
+Look at a packing-room image | Mark visible features | Ask what lighting might change
+Measure an image feature | Read the inspector's label | Keep feature and label separate
+Look at training scores | Pick a cutoff | State how to handle equality
+Group fruit by batch | Set one batch aside | Keep it out of rule design
+Read the score | Compare it with the cutoff | Record the flag before checking
+Compare flag with actual label | Find extra flags and misses | Name the consequence
+Keep the same fruit | Test under shade | Compare the flags with the lit station
+Hold batch and cutoff fixed | Change one condition | Record what moved
+Tally the four outcomes | Label what was counted | Mark error counts by condition
+Name the untested setting | Find why it matters | Suggest a small follow-up test
+Find the exact cutoff | Run the boundary score | Compare the trace with your rule
+Fit on the training batch | Trace the fresh fruit sample | Count the errors
+Find the dated notice | Underline the relevant words | Answer from the notice
+Read one generated claim | Match it to the same source fact | Correct any change
+State who needs the answer | Tell the assistant which source to use | Say when to refer the question
+Look for the missing detail | Mark what the source omits | Refer to a person who can check
+Read both publication dates | Check which notice applies | Cite the dated source
+Extract the claim in Python | Compare with the source text | Flag it for review
+Use the same source fact | Check each language reply | Ask a speaker about differences
+Ask the same question twice | Change one prompt instruction | Score both replies against the notice
+Spot the private detail | Replace it with practice data | Check what would leave the classroom
+Keep the draft and source | Mark any AI contribution | Name who checked it
+Find the instruction that failed | Rewrite it for the new notice | Recheck the answer against the source
+Read the fresh notice | Mark unsupported claims | Verify, correct or refer
+Choose a process to check | Describe the available feature | Name who can confirm the result
+Write a feature on each card | Add the reference label separately | Group cards into batches
+Use the training cards | Set the cutoff and tie rule | Write what a flag means
+Write a source title and date | Copy only the needed fact | Add a referral contact
+Open the reserved batch | Record predictions first | Compare them with the labels
+Choose the verified result | Draft the message | Say which detail still needs checking
+Ask what the reader needs | Review language and access | Confirm meaning with a speaker
+Keep the rule fixed | Change one test condition | Count errors under both settings
+Record the question and method | Attach one checked result | Name a limit
+Show your source or score | Listen for one challenge | Correct the weak step
+Mark the missed skill | Practise with a fresh case | Save the corrected working
+Try the method in a new setting | Check the same evidence types | Say which local detail changed
+@form-3
+Draw how a request starts | Follow the staff handoff | Mark when the resident hears back
+List possible form fields | Keep fields needed for delivery | Remove private extras
+Count otherwise eligible requests | Mark who could not apply | Compare excluded counts
+Trace an online request | Trace a phone or desk request | Compare where both enter the queue
+Spot the disputed zone | Ask staff to check the address | Record the correction and tell the resident
+Choose who keeps the log | Record decision and reason | Limit access to the record
+Pick a specific access need | Try the current route | Draw a usable alternative
+Check how labels were assigned | Find applicants the log missed | Flag the count that needs review
+Encode the current rule | Test the same cases after a fix | Compare who can reach review
+Write both fixes | Test on the same requests | Compare the trade-offs
+Find the blocked step | Repair one handoff | Test the repair on a fresh request
+Read a new request | Find who is excluded | Trace a fairer route to review
+Name the route decision | Identify the information available | Name who acts on a closure
+Pick a simple existing rule | Trace its first decision | Keep it as the comparison
+Read the actual closure | Read the rule's flag | Label the match or error
+Use the same test trips | Count baseline and candidate errors | Compare consequences
+Find a false flag | Find a missed closure | Say who is affected by each
+Count flagged trips | Compare with review capacity | Decide how to handle overflow
+Mark a local road constraint | Update the practice case | Trace which decision it changes
+Set a trip aside first | Predict before the answer is opened | Compare with the actual result
+Tally errors by method | Label the counts in the graph | Point to one consequential difference
+Name the decision owner | Show both sets of errors | Recommend a next step
+Review the error type | Correct the trace | Check the same step on fresh trips
+Run the baseline on a new batch | Run the second rule on the same batch | Explain an error that matters
+Describe the problem | Name who can act | Agree what evidence would help
+Name each necessary field | Mark private fields to exclude | Record approval for the sheet
+Write the simple rule first | Freeze its decisions on paper | Keep its score for comparison
+Keep related trips together | Reserve the new batch | Record what the batch represents
+Apply both methods | Count matches and errors | Link one error to a person
+Trace who can make a request | Find a barrier | Test a second way in
+Lay out question and methods | Add a labelled comparison | Explain the practical limit
+Trace a classmate's handoff | Mark where a reader got stuck | Revise that step
+Keep the design fixed | Open the fresh trip record | Record the score before revising
+State the decision and evidence | Explain one error | Say who should review it
+Try a practice question | Work out why it was missed | Solve a fresh question
+Try a different route | Record which information changed | Decide whether the old rule transfers
+@form-4
+Name a dispatch decision | Draw the prediction and handoff | Identify who acts
+Write the scheduled time | Set the lateness condition | Derive a label from arrival
+Draw a line at 09:00 | Sort available and later fields | Use only the available fields
+Name a simple comparison | Write its rule before fitting | Record how it will be scored
+Trace a fixed rule | Trace a model fitted on rows | Check a generated message against a source
+Read the time fields | Calculate the delay | Apply the written label condition
+Show the score to staff | Check the evidence they use | Record the final call
+Name the observational unit | Record place, time and units | Separate rows that measure different things
+Pick sites and a time window | Mark who can collect rows | Record reasons for gaps
+Gather the question and label | Mark decision-time fields | Save a traceable example
+Find a field used too early | Fix the decision-time table | Trace a fresh example
+Read the new freight case | Exclude after-decision fields | Justify the label and handoff
+Pair rain and river readings | Match the same site and period | Record paired observations
+Locate each gap | Record its known reason | Track which rows can be compared
+Sort observations | Find the median | Describe the spread with units
+Put one variable on each axis | Plot one point per matched row | Describe the visible pattern
+Connect rain to river height | Connect rain to pump use | Identify the shared influence
+Agree a common window | Match records in that window | Count pairs after matching
+Load the CSV | Preserve blanks and units | Check the row count before plotting
+State the question | Choose axes and a suitable scale | Check that the chart answers it
+Read an observation from a new site | Compare instruments and dates | State what the old sample can support
+Name the observations used | Explain the pattern in the plot | State the limit on the claim
+Correct the joining or plotting step | Recount the paired rows | Try a different time window
+Read the new river records | Plot matched values | Explain what the sample cannot show
+Read the recorded leaf feature | Check the inspection label | Set a decision a grower can review
+Group records by batch | Set aside whole test batches | Use training records to fit
+Separate the training labels | Average the feature in each group | Keep both means for prediction
+Mark both means on a line | Locate the halfway point | Apply the chosen tie rule
+Fit on training rows only | Predict the reserved rows | Check predicted and actual labels
+Predict the training majority | Score both methods on the same test | Compare errors on that test
+Group errors by lighting or site | Show the denominator for each group | Examine one recurring mistake
+Keep the rule fixed | Test on a different farm | Explain why transfer could fail
+State the comparison rule | Report held-out results | Recommend a next test
+Freeze the batch split | Fit and score independently | Submit the steps with the result
+Check the missed item type | Redo the calculation or trace | Verify on a different sample
+Share data, split and rule | Ask someone to repeat the test | Record errors and next action
+@form-5
+Read an incoming call | Record actual urgency and flag | Keep both fields in the log
+Draw actual events and non-events | Split by flagged versus unflagged | Tally the four cells
+Start with actual urgent calls | Count those caught by the rule | Divide caught by actual urgent
+Start with flagged calls | Count the flags that were urgent | Divide correct flags by all flags
+Start with actual non-urgent calls | Count those that were flagged | Divide false flags by non-urgent calls
+Write both group rates | Subtract the percentages | Report the gap in percentage points
+Lower or raise the cutoff | Recount catches and false alarms | Compare with staff capacity
+Check how many cases qualify | Identify a zero denominator | Report that rate as undefined
+Enter counts in Excel | Inspect which cells each formula uses | Check one rate on paper
+Keep the cutoff fixed | Test with a fresh call log | Check group counts before comparing
+Spot the swapped denominator | Correct the rate | Try it on a fresh matrix
+Read the new call log | Fill the four cells | Explain one rate and its denominator
+Record the source date | Find the relevant visitor fact | Keep a copy for scoring
+Match each question by meaning | Agree the expected fact in both languages | Review wording with speakers
+Read both replies | Mark supported, wrong or refer | Report results by language
+Specify the dated source | Say what to do if it is silent | Test the instruction
+Keep the question set fixed | Change one prompt version | Compare replies using the same criteria
+Open the claimed source | Locate the supporting line | Mark a claim that has no support
+Find the absent fact | Identify an appropriate staff route | Refer the question
+Ask a speaker to review meaning | Resolve a disputed score | Record the agreed criterion
+Remove names and booking details | Keep the facts the question needs | Confirm the test set is safe to share
+Count results and referrals | Show both denominators | Explain one failure from the source
+Find the missing fact | Apply the referral rule | Record the corrected score
+Read the new dated notice | Score both replies | Justify one score from the evidence
+Name the facilities decision | Describe the outcome you can measure | Agree who will review it
+Set dates, unit and location | Collect approved rows | Note the source and gaps
+Record the manual check | Calculate its baseline result | Keep its rule for comparison
+Choose a candidate method | Apply the same outcome definition | Reserve the shared test period
+Name the reserved dates | Hold them outside model design | Record the split decision
+Run both methods on reserved rows | Calculate the chosen metrics | Check their denominators
+Read the rows both methods miss | Find a shared condition | Plan a follow-up check
+Explain the question and method | Report the comparison and limits | Refer a decision to the owner
+Hand over the instructions | Let someone repeat the calculation | Resolve discrepancies in the record
+Show the result on unseen evidence | Explain who bears an error | Defend one next action
+Read the feedback | Rework the missed method | Check it on a fresh item
+Pass on the data and instructions | Point out what remains uncertain | Name who will follow up
+@lower-sixth
+Name the service decision | Put a model score in the workflow | Show who confirms the action
+Mark stops as vertices | Draw available routes as edges | Explain one weight
+Read the question about the records | Look for known labels | Choose classification or clustering
+Multiply inputs by weights | Add the bias | Apply the activation
+Compute the hidden activations | Pass them to the output | Trace the resulting score
+Read the model score | Compare predicted and observed frequencies | Check before calling it a probability
+Compare threshold candidates | Count misses and false flags | Choose an operating point with staff
+Find who collected each input | Record time and unit | Ask where records are missing
+Trace the prompt and source | Read the draft claim | Verify before sending
+Sketch data, model and action | Mark where evidence is checked | Add the human handoff
+Recalculate each hidden node | Trace the output on a new input | Compare with your first working
+Choose the task type | Trace the required step | Explain what the score permits
+Count actual events | Divide by all observed cases | Record the base rate
+Cross actual class with alert | Enter all four counts | Check the sum against the total
+Start with actual positives for recall | Start with predicted positives for precision | Compare the denominators
+Hold recall and false-positive rate fixed | Change the event base rate | Calculate what happens to precision
+Find successes and total | Work the Wilson centre and radius | Report the interval endpoints
+Check both event counts | Compare uncertainty at the same rate | Explain why the widths differ
+Fill spreadsheet numerators and totals | Compare with a hand calculation | Check what blank cells mean
+Identify trips that share a vessel | Keep dependence visible | Choose an analysis unit
+Count each location separately | Show uncertainty with group sizes | Limit the comparison
+State the observed rate and interval | Explain its practical meaning | Mark a review condition
+Find the denominator error | Recompute the rate and interval | Test on a different set of counts
+Read a fresh alert table | Calculate the requested quantities | Explain one uncertainty
+Assign training rows | Choose a candidate on validation | Reserve test for final evaluation
+Find shared vessels and future fields | Group rows and remove leaks | Record the split
+Score candidates on validation | Compare costs at each cutoff | Choose a rule before opening test
+Record model version and cutoff | Save the validation decision | Keep the test closed
+Use the frozen choice | Score the reserved test once | Report all results
+Compare size and features by site | Check performance after the shift | Name what needs fresh evidence
+Keep each vessel in one fold | Repeat across grouped folds | Summarise variation in scores
+Run the baseline and model | Use the same test groups | Compare uncertainty and errors
+Name a second site and period | Set test criteria in advance | Describe the sample you need
+Share version, data and split | Ask a classmate to repeat | Explain any mismatch
+Mark the weak skill | Solve a different case | Compare the steps with the feedback
+Package model, baseline and checks | Record what cannot be inferred | Hand over the test protocol
+@upper-sixth
+Name the service action | Identify who may be affected | Map who approves it
+Define group and reference outcome | Record who supplied each label | Flag disputed or missing cases
+Count selected in each group | Divide by all eligible in each group | Compare selection rates
+Count actual events and non-events by group | Compute recall and false-positive rate | Report both rates with counts
+Describe a concrete harm | Choose the rate that measures it | Explain what the rate leaves out
+Run a second cutoff on the same cases | Compare harms and review workload | Record who sets the threshold
+Tell the user the decision | Offer a usable appeal route | Record who corrects a confirmed error
+Name the failure and trigger | Assign an owner and response | Test the response with a practice case
+Read the monitoring measure | Check the stop condition | Ask the owner to rehearse the action
+Use a second service case | Compare labels and affected groups | Decide which audit measures still fit
+Inspect the new review log | Locate one failure point | Write and test a revised rule
+Audit the fresh cases | Explain a metric and an appeal | Justify who may pause use
+Split an input into tokens | Show what the context includes | Mark where meaning depends on neighbours
+Use the query for comparison | Score the keys | Weight the values
+Exponentiate each score | Divide by the sum | Check weights add to one
+Run the attention cell | Check the shape of the result | Compare with the small hand example
+Separate the attention pattern from evidence | Check the claim against the source | State what the output alone cannot prove
+Find dated notice F13 | Check a fact in the original | Mark the answer as verified or refer
+Define correct, wrong and refer | Agree how to score missing facts | Test the criteria with a second marker
+Fix the questions and sources | Run both versions | Review differences by language
+Write equivalent new questions | Verify source facts with speakers | Keep the set outside prompt design
+Report results with denominators | State sample and language limits | Propose the next test
+Recheck a disputed score | Rework the attention weights | Record the correction
+Explain a token-to-answer step | Check a fresh bilingual reply | Cite the supporting evidence
+Name the decision and owner | Identify who could be affected | State conditions for a trial
+Document fields, sources and collection times | Check consent and coverage | Record gaps and disputed cases
+Write the current or simple rule | Validate its use in the workflow | Keep it for comparison
+Keep related records together | Reserve independent evidence | Document exactly which rows go where
+Freeze the chosen method | Score it beside the baseline | Report matched results and limits
+Find the site with weaker evidence | Check subgroup sizes and errors | Propose a targeted follow-up
+Record intended use and training scope | Give metrics and limitations | Name the review owner
+Define a trigger for fallback | Identify the manual route | Rehearse switching and notifying staff
+Supply data, split and versions | Have another team rerun the comparison | Investigate discrepancies
+State the choice and conditions | Show evidence and failure cases | Explain when you would stop
+Review the missed reasoning | Work a fresh question | Record a corrected explanation
+Share the audit and fallback | Hand over responsibilities | Name the next check date
+@beyond-cape
+Define an event a human can verify | Name when it is counted | Record who acts on it
+Trace a candidate and baseline | Calculate one rate with the right total | Mark the skill to revisit
+Mark repeated trips from each vessel | Keep vessel groups visible | Explain which rows may depend on each other
+Sum caught events across groups | Sum actual events across groups | Divide the pooled counts
+Draw vessel groups with replacement | Include every trip from each draw | Repeat with another draw
+Select a fixed seed for the exercise | Resample and score vessel groups | Save the distribution and settings
+Sort the bootstrap values | Locate the requested quantiles | Explain what the interval describes
+Draw individual trips in one run | Draw vessel groups in the other | Compare spread and assumptions
+Leave one vessel out | Recompute the pooled rate | Explain dependence on that group
+Open provided records | Work the rule or run local Python | Record how someone could repeat it
+Find the pooling or grouping error | Correct the calculation | Try a fresh log
+Read the repeat trips | Reproduce a grouped check | Explain the analysis unit
+Set the metric and threshold | Require evidence over defined weeks | Name who reviews a trigger
+Count catches and actual events each week | Check both weekly rates | Apply the consecutive-week rule
+Find the week with no actual events | Mark recall undefined | Apply the rule for missing evidence
+Keep night-route cases separate | Check which vessel groups appear | Record what transfers and what needs data
+Name a cost of a false flag or miss | Choose a unit for the cost | Compare practical consequences
+Pair methods on the same sites and cases | Report counts for each site | Check whether the difference transfers
+Trace how an incident is reported | Find a channel people cannot use | Add another route to review
+Make one row per reporting period | Record numerator, denominator and owner | Test the trigger formula on a blank week
+Show the stop trigger | Switch to the agreed fallback | Log who was told
+Explain the rule and observed results | State open questions by route | Assign the next monitoring action
+Mark the wrong trigger decision | Replay the sequence in order | Check a fresh set of weekly results
+Read the new weekly log | Apply the monitored trigger | Justify escalation or continued review
+Name who can act and when | Describe the affected service | Set a decision that the evidence can support
+Set baseline, outcome and split | Fix review and stop criteria | Record the protocol before testing
+Name fields, units and groups | Add source and missingness rules | Review access to the sheet
+Run the baseline on fixed cases | Reproduce its published count | Flag discrepancies
+Keep repeated trips together | Compare results by route and vessel | Report uncertainty and limitations
+Mark the condition with no evidence | Say what question remains open | Design a small follow-up test
+Assign metric, schedule and owner | Set a trigger and safe fallback | Rehearse the reporting route
+Read an incident card | Apply the escalation plan | Record the action and its owner
+Give the team the data and instructions | Ask for an independent rerun | Explain why any results differ
+State your pilot recommendation | Show grouped evidence and limits | Say what would trigger a pause
+Review the missed analysis | Work a comparable example | Justify your revision
+Choose a fresh context | Test the same question with local evidence | Hand over the unresolved decisions

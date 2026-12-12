@@ -8,9 +8,17 @@ Audit fairness, compute toy attention and defend a bounded release decision. All
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
+[Weekly lesson visuals](../../visuals/upper-sixth.md) · [Print the visual guide (PDF)](../../visuals/upper-sixth.pdf)
+
 ## Unit 16. Who can appeal an automated decision?
 
 18 teaching hours · Trinidad and Tobago energy service and Panama service desks
+
+![Trinidad and Tobago and Panama · service desks. Stops are Read a service decision, Compare group outcomes, Send an appeal for review.](../../visuals/art/unit-16.webp)
+
+The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
+
+[Play the 3D GIF](../../visuals/art/unit-16.gif) · [Week 1 diagram](../../visuals/upper-sixth.md#week-1)
 
 **Learning objective.** Compare subgroup rates, assign accountability and design a review and appeals process.
 
@@ -29,6 +37,12 @@ A risk register gives a named owner, trigger, action and review date. A useful a
 ## Unit 17. From tokens to a verified answer
 
 18 teaching hours · Aruba and Bonaire guest information, regional bilingual services
+
+![Aruba and Bonaire · guest information. Stops are Split the text into tokens, Weight values with attention, Verify the answer.](../../visuals/art/unit-17.webp)
+
+The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
+
+[Play the 3D GIF](../../visuals/art/unit-17.gif) · [Week 13 diagram](../../visuals/upper-sixth.md#week-13)
 
 **Learning objective.** Trace simplified attention and test an assistant against a small fixed bilingual evidence pack.
 
@@ -49,6 +63,12 @@ A prompt states the job, includes approved evidence and specifies the response a
 ## Unit 18. Make the case for a limited pilot
 
 24 teaching hours · Regional logistics across Colombia, Jamaica and Saint Martin
+
+![Colombia, Jamaica and Saint Martin · trial review. Stops are Prepare the trial record, Compare sites and errors, Rehearse the fallback.](../../visuals/art/unit-18.webp)
+
+Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
+
+[Play the 3D GIF](../../visuals/art/unit-18.gif) · [Week 25 diagram](../../visuals/upper-sixth.md#week-25)
 
 **Learning objective.** Defend a reproducible capstone with a baseline, fairness tests, an owner and stop criteria.
 

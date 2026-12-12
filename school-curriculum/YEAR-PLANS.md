@@ -4,7 +4,7 @@ Curriculum developed by Adrian Dunkley for the Caribbean AI Association.
 
 Start with the decision a pupil needs to explain at the end of the year. Each guide fills three 12-week terms with an activity, evidence to check and work to try at home. These are planning weeks. Place them on your school calendar and make room for exams, closures and local events.
 
-[Download the year plans for all forms (PDF)](year-plans.pdf) · [How to teach and mark the course](TEACHING.md)
+[Download the year plans for all forms (PDF)](year-plans.pdf) · [How to teach and mark the course](TEACHING.md) · [Weekly lesson visuals](VISUALS.md)
 
 | Form | Weekly hours | Year hours | Year plan |
 |---|---:|---:|---|

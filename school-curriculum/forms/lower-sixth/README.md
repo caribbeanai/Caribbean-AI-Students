@@ -8,9 +8,17 @@ Trace a neural network, quantify uncertainty and evaluate on a reserved group. U
 
 Curriculum developed by Adrian Dunkley. The figures, model replies and exercises are classroom practice data. Use the teacher's approved sources for real services or decisions.
 
+[Weekly lesson visuals](../../visuals/lower-sixth.md) · [Print the visual guide (PDF)](../../visuals/lower-sixth.pdf)
+
 ## Unit 13. Trace a model from a question to an action
 
 16 teaching hours · Turks and Caicos visitor access and regional ferry routing
+
+![Turks and Caicos · visitor routing. Stops are Draw the journey links, Trace the model score, Hand off the decision.](../../visuals/art/unit-13.webp)
+
+The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
+
+[Play the 3D GIF](../../visuals/art/unit-13.gif) · [Week 1 diagram](../../visuals/lower-sixth.md#week-1)
 
 **Learning objective.** Compare routing, prediction, grouping and generation, then trace a small neural network.
 
@@ -32,6 +40,12 @@ A neuron multiplies inputs by weights, adds a bias and applies an activation. Re
 
 22 teaching hours · Cayman Islands marine monitoring practice
 
+![Cayman Islands · marine alerts. Stops are Count observed events, Cross alerts with events, Explain a rate.](../../visuals/art/unit-14.webp)
+
+A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
+
+[Play the 3D GIF](../../visuals/art/unit-14.gif) · [Week 13 diagram](../../visuals/lower-sixth.md#week-13)
+
 **Learning objective.** Calculate conditional probabilities, build a Wilson interval and explain what small subgroups imply.
 
 The base rate is how often an event occurs in the population at the point of decision. An alert can be sensitive and still raise many false alarms when the event is rare. Write the counts before switching between probability given an event and probability given an alert.
@@ -51,6 +65,12 @@ A confidence interval gives a range under a sampling method. The class uses the 
 ## Unit 15. Freeze the test before choosing a model
 
 22 teaching hours · Guyana and French Guiana river transport
+
+![Guyana and French Guiana · river transport. Stops are Group trips by vessel, Choose on validation, Open the test once.](../../visuals/art/unit-15.webp)
+
+The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
+
+[Play the 3D GIF](../../visuals/art/unit-15.gif) · [Week 25 diagram](../../visuals/lower-sixth.md#week-25)
 
 **Learning objective.** Use validation to choose a threshold, evaluate once on a separate site and flag data leakage.
 
