@@ -18,7 +18,7 @@ Read the arrows from left to right. The numbered stops in the 3D scene show the 
 
 The clock separates the information staff have at dispatch from later arrival records. A score must use the fields available before the decision.
 
-[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=1#lesson-visuals)
+[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/1)
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ Map Puerto Rico freight arrivals before and after the 09:00 call. Name the dispa
 
 The clock separates the information staff have at dispatch from later arrival records. A score must use the fields available before the decision.
 
-[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=2#lesson-visuals)
+[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/2)
 
 ```mermaid
 flowchart LR
@@ -62,7 +62,7 @@ Label delays at 12, 20 and 25 minutes under the stated rule. Compare greater-tha
 
 The clock separates the information staff have at dispatch from later arrival records. A score must use the fields available before the decision.
 
-[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=3#lesson-visuals)
+[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/3)
 
 ```mermaid
 flowchart LR
@@ -84,7 +84,7 @@ Cross out actual arrival and signed receipt. Explain why each would give a misle
 
 The clock separates the information staff have at dispatch from later arrival records. A score must use the fields available before the decision.
 
-[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=4#lesson-visuals)
+[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/4)
 
 ```mermaid
 flowchart LR
@@ -106,7 +106,7 @@ Turn a queue-count check into a manual rule. Compare the written criterion with 
 
 The clock separates the information staff have at dispatch from later arrival records. A score must use the fields available before the decision.
 
-[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=5#lesson-visuals)
+[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/5)
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ Compare a rule engine, classifier and generated passenger message. Use one dispa
 
 The clock separates the information staff have at dispatch from later arrival records. A score must use the fields available before the decision.
 
-[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=6#lesson-visuals)
+[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/6)
 
 ```mermaid
 flowchart LR
@@ -150,7 +150,7 @@ Change the label rule in a new notebook cell. Print labels for 19, 20 and 21 min
 
 The clock separates the information staff have at dispatch from later arrival records. A score must use the fields available before the decision.
 
-[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=7#lesson-visuals)
+[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/7)
 
 ```mermaid
 flowchart LR
@@ -172,7 +172,7 @@ Read a false-delay example and decide who confirms it. Budget how many checks fi
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=8#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/8)
 
 ```mermaid
 flowchart LR
@@ -194,7 +194,7 @@ Compare trips, boats and days in two local files. Pick a unit of analysis and ti
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=9#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/9)
 
 ```mermaid
 flowchart LR
@@ -216,7 +216,7 @@ Choose comparable trips from two depots. Leave a late shift out deliberately and
 
 The clock separates the information staff have at dispatch from later arrival records. A score must use the fields available before the decision.
 
-[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=10#lesson-visuals)
+[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/10)
 
 ```mermaid
 flowchart LR
@@ -238,7 +238,7 @@ Combine the target, three available fields, manual baseline and five practice la
 
 The clock separates the information staff have at dispatch from later arrival records. A score must use the fields available before the decision.
 
-[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=11#lesson-visuals)
+[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/11)
 
 ```mermaid
 flowchart LR
@@ -260,7 +260,7 @@ Read feedback on one boundary or leakage item. Trace a new rule on the same-size
 
 The clock separates the information staff have at dispatch from later arrival records. A score must use the fields available before the decision.
 
-[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=12#lesson-visuals)
+[Play the 3D GIF](art/unit-07.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/12)
 
 ```mermaid
 flowchart LR
@@ -284,7 +284,7 @@ Give an unseen dispatch record and ask for labels, leakage and a baseline with a
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=13#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/13)
 
 ```mermaid
 flowchart LR
@@ -306,7 +306,7 @@ Use Belize, Guyana or Suriname practice pairs. Write mm and cm on separate colum
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=14#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/14)
 
 ```mermaid
 flowchart LR
@@ -328,7 +328,7 @@ Find values usable in the height-only summary and those usable in a scatterplot.
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=15#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/15)
 
 ```mermaid
 flowchart LR
@@ -350,7 +350,7 @@ Calculate medians by place and compare a range or interquartile range. Flag an u
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=16#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/16)
 
 ```mermaid
 flowchart LR
@@ -372,11 +372,11 @@ Plot complete pairs in two groups. Label axes and distinguish identical x values
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=17#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/17)
 
 ```mermaid
 flowchart LR
-    A["Connect rain to river height"] --> B["Connect rain to pump use"] --> C["Identify the shared influence"]
+    A["Rain can raise river height"] ~~~ B["Rain can increase pumping"] ~~~ C["Check for a shared cause"]
 ```
 
 Sketch how rain may change river height and pump use. Mark what the scatterplot observes.
@@ -394,7 +394,7 @@ Sketch how rain may change river height and pump use. Mark what the scatterplot 
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=18#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/18)
 
 ```mermaid
 flowchart LR
@@ -416,7 +416,7 @@ Compare two weeks with different weather. Match the dates or explain the mismatc
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=19#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/19)
 
 ```mermaid
 flowchart LR
@@ -438,7 +438,7 @@ Use the paired records notebook. Filter absent values without removing observed 
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=20#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/20)
 
 ```mermaid
 flowchart LR
@@ -460,7 +460,7 @@ Compare a count chart with a scatterplot for this question. Identify the caption
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=21#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/21)
 
 ```mermaid
 flowchart LR
@@ -482,7 +482,7 @@ Try a rainfall and water-level sample from Guatemala or Chile. State how definit
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=22#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/22)
 
 ```mermaid
 flowchart LR
@@ -504,7 +504,7 @@ Give a site manager a graph, one supported sentence and one measurement to colle
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=23#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/23)
 
 ```mermaid
 flowchart LR
@@ -526,7 +526,7 @@ Apply marking feedback to a graph, then make a new one with a different blank en
 
 Compare observations from the same site and period. Rain can affect both river height and pump use, so a pattern in the plot needs an explanation.
 
-[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=24#lesson-visuals)
+[Play the 3D GIF](art/unit-08.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/24)
 
 ```mermaid
 flowchart LR
@@ -550,7 +550,7 @@ Use an unseen set of paired measurements. Assess complete pairs, median and a ca
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=25#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/25)
 
 ```mermaid
 flowchart LR
@@ -572,7 +572,7 @@ Identify the spots feature and reference labels in Belize practice examples. Sor
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=26#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/26)
 
 ```mermaid
 flowchart LR
@@ -596,7 +596,7 @@ Reserve whole batches before fitting. Ask someone else to store the test labels.
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=27#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/27)
 
 ```mermaid
 flowchart LR
@@ -618,7 +618,7 @@ Use a worksheet and calculator to find healthy and damaged averages from trainin
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=28#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/28)
 
 ```mermaid
 flowchart LR
@@ -640,7 +640,7 @@ Use nearest mean and the agreed tie rule. Test numbers just either side of the m
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=29#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/29)
 
 ```mermaid
 flowchart LR
@@ -662,7 +662,7 @@ Fit centres from the training records and run both classifiers on the held-out e
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=30#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/30)
 
 ```mermaid
 flowchart LR
@@ -684,7 +684,7 @@ Predict the most frequent training label on every reserved row. Compare against 
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=31#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/31)
 
 ```mermaid
 flowchart LR
@@ -706,7 +706,7 @@ Test a fresh shaded batch. Keep the original split and model version clear in th
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=32#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/32)
 
 ```mermaid
 flowchart LR
@@ -728,7 +728,7 @@ Use the Saint Lucia or Chile case to design a matching test. Keep units and labe
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=33#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/33)
 
 ```mermaid
 flowchart LR
@@ -750,7 +750,7 @@ Order decision, samples, method, comparison and limits in one reproducible file.
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=34#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/34)
 
 ```mermaid
 flowchart LR
@@ -772,7 +772,7 @@ Classify fresh rows and explain a case on which the classifier should refer to a
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=35#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/35)
 
 ```mermaid
 flowchart LR
@@ -794,7 +794,7 @@ Use the Form 4 paper. Rework a test-split or boundary question on a fresh exampl
 
 Separate whole batches before fitting the leaf rule. Use the same reserved leaves to test the classifier and the majority-label rule.
 
-[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-4&week=36#lesson-visuals)
+[Play the 3D GIF](art/unit-09.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-4/36)
 
 ```mermaid
 flowchart LR

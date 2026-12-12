@@ -29,7 +29,7 @@ FORMS = {
     'X': ('beyond-cape', 'Beyond CAPE'),
 }
 
-COMPARISONS = {('form-1', 8), ('form-1', 14), ('upper-sixth', 14)}
+COMPARISONS = {('form-1', 8), ('form-1', 14), ('form-4', 17)}
 
 FIGURES = {
     ('form-1', 14): ('read-the-gauge', 'Measured zero belongs in the mean. An unread gauge leaves a blank.'),
@@ -58,7 +58,7 @@ FIGURES = {
 SITE = 'https://caribbeanaiassociation.com'
 PUBLIC = SITE + '/high-school-ai-curriculum'
 CREDIT = 'Curriculum developed by Adrian Dunkley'
-PALETTE = ('#fceee1', '#e0f2ec', '#eee9f7')
+PALETTE = ('#fceee1', '#e0f2ec', '#eee9f7', '#fae5e1')
 
 def parse(weeks, steps):
     lines: dict[str,list[list[str]]] = {}
@@ -68,7 +68,7 @@ def parse(weeks, steps):
             lines[slug] = []
         else:
             parts = line.split(' | ')
-            if len(parts) != 3 or not all(parts):
+            if len(parts) not in (3,4) or not all(parts):
                 raise ValueError(line)
             lines[slug].append(parts)
 
@@ -83,11 +83,11 @@ def parse(weeks, steps):
             term, title, _ = fields
             form['terms'].append(title)
         else:
-            title, activity, check, _ = fields
+            title, activity, check, homework = fields
             index = len(form['weeks'])
             w = {
                 'number':index+1, 'term':int(term), 'unit':int(key), 'title':title,
-                'activity':activity, 'check':check, 'steps':lines[form['id']][index],
+                'activity':activity, 'check':check, 'homework':homework, 'steps':lines[form['id']][index],
                 'comparison':(form['id'], index+1) in COMPARISONS,
             }
             if figure := FIGURES.get((form['id'],index+1)):
@@ -105,7 +105,7 @@ def scene_data():
             for unit,c in CASES.items()}
 
 def public_week(slug, number):
-    return f'{PUBLIC}?form={slug}&week={number}#lesson-visuals'
+    return f'{PUBLIC}/courses/{slug}/{number}'
 
 def write_form_markdown(pack, f):
     name, slug = f['title'], f['id']
@@ -126,7 +126,7 @@ def write_form_markdown(pack, f):
         edge = ' ~~~ ' if week['comparison'] else ' --> '
         nodes = edge.join(
             f'{node}["{text.replace(chr(34), "&quot;")}"]'
-            for node,text in zip('ABC',week['steps'])
+            for node,text in zip('ABCD',week['steps'])
         )
         markdown.append(
             f'### Week {n}\n\n<details>\n<summary>{escape(week["title"])}</summary>\n\n'
@@ -259,13 +259,14 @@ def render_print_guide(f, dest, art):
             box_y = y-84
             gap = 12
             available = card_w-22
-            box_w = (available-2*gap)/3
+            count = len(w['steps'])
+            box_w = (available-(count-1)*gap)/count
             for k,step in enumerate(w['steps']):
                 xp = x0+k*(box_w+gap)
                 page.setFillColor(colors.HexColor(PALETTE[k]))
                 page.roundRect(xp,box_y,box_w,49,5,stroke=0,fill=1)
                 text(escape(step),s_steps,xp+4,box_y+40,box_w-8,36)
-                if k<2 and not w['comparison']:
+                if k<count-1 and not w['comparison']:
                     xx = xp+box_w+1
                     yy = box_y+24.5
                     page.setStrokeColor(faded)

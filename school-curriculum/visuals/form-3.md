@@ -18,7 +18,7 @@ Read the arrows from left to right. The numbered stops in the 3D scene show the 
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=1#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/1)
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ Follow a simulated water request from resident to dispatch. Identify the point w
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=2#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/2)
 
 ```mermaid
 flowchart LR
@@ -62,7 +62,7 @@ Cross out unnecessary items on the Saint Kitts and Nevis form. Explain why zone 
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=3#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/3)
 
 ```mermaid
 flowchart LR
@@ -84,7 +84,7 @@ Work the example of nine people out of 30. State the denominator and what group 
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=4#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/4)
 
 ```mermaid
 flowchart LR
@@ -106,7 +106,7 @@ Run paired paper requests through an app and telephone intake. Hold priority rul
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=5#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/5)
 
 ```mermaid
 flowchart LR
@@ -130,7 +130,7 @@ Give a pupil an incorrect request record and a way to ask for a correction.
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=6#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/6)
 
 ```mermaid
 flowchart LR
@@ -152,7 +152,7 @@ Sort queue, contact and irrelevant fields. Decide which are needed after a reque
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=7#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/7)
 
 ```mermaid
 flowchart LR
@@ -174,7 +174,7 @@ Compare a form on a narrow screen with a printed notice. Test how a reader finds
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=8#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/8)
 
 ```mermaid
 flowchart LR
@@ -196,7 +196,7 @@ Discuss why no record of a complaint does not establish that everyone had access
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=9#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/9)
 
 ```mermaid
 flowchart LR
@@ -218,7 +218,7 @@ Run the Unit 5 notebook. Trace the retained fields as a paper alternative.
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=10#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/10)
 
 ```mermaid
 flowchart LR
@@ -240,7 +240,7 @@ Compare staffed calls and a paper desk with equal priority. State the hours and 
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=11#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/11)
 
 ```mermaid
 flowchart LR
@@ -262,7 +262,7 @@ Read a second mock service form and revise one data or appeal rule after a peer 
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=12#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/12)
 
 ```mermaid
 flowchart LR
@@ -286,7 +286,7 @@ Independently map a new queue and compute an exclusion percentage.
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=13#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/13)
 
 ```mermaid
 flowchart LR
@@ -308,7 +308,7 @@ Choose what counts as delayed and decide who has authority to follow up.
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=14#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/14)
 
 ```mermaid
 flowchart LR
@@ -330,7 +330,7 @@ Compare a printed timetable with a driver check-in. Give one reason to keep an e
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=15#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/15)
 
 ```mermaid
 flowchart LR
@@ -352,7 +352,7 @@ Separate the teacher's reference labels from the two practice methods. Trace the
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=16#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/16)
 
 ```mermaid
 flowchart LR
@@ -374,7 +374,7 @@ Use the Unit 6 notebook or a pencil tally on the six Saint Vincent trips.
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=17#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/17)
 
 ```mermaid
 flowchart LR
@@ -396,7 +396,7 @@ Assign a cost in review time and a cost in missed updates. Choose what matters m
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=18#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/18)
 
 ```mermaid
 flowchart LR
@@ -418,7 +418,7 @@ Limit the teacher's checking time and choose which alerts a person can review.
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=19#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/19)
 
 ```mermaid
 flowchart LR
@@ -440,7 +440,7 @@ Try cases from Antigua and Barbuda or the Virgin Islands. Test whether a rule ch
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=20#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/20)
 
 ```mermaid
 flowchart LR
@@ -462,7 +462,7 @@ Give a new student-labelled trip after the rule has been written down.
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=21#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/21)
 
 ```mermaid
 flowchart LR
@@ -484,7 +484,7 @@ Draw two columns for each method and put misses and false flags in different col
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=22#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/22)
 
 ```mermaid
 flowchart LR
@@ -506,7 +506,7 @@ Give the transport lead a recommendation and name the check that comes before ac
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=23#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/23)
 
 ```mermaid
 flowchart LR
@@ -528,7 +528,7 @@ Follow a peer's reproduction steps and mark the first unclear instruction.
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=24#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/24)
 
 ```mermaid
 flowchart LR
@@ -552,7 +552,7 @@ Use a new four-trip table. Compare the baseline and rule, then make a small tria
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=25#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/25)
 
 ```mermaid
 flowchart LR
@@ -574,7 +574,7 @@ Select a school service or regional case. Ask who makes the decision and who can
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=26#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/26)
 
 ```mermaid
 flowchart LR
@@ -596,7 +596,7 @@ Use constructed or public data and write local language instructions. Remove inf
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=27#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/27)
 
 ```mermaid
 flowchart LR
@@ -618,7 +618,7 @@ Record same-day timetable or another manual choice before building a rule.
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=28#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/28)
 
 ```mermaid
 flowchart LR
@@ -640,7 +640,7 @@ Use reference labels and record one deliberately difficult row. Reserve the batc
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=29#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/29)
 
 ```mermaid
 flowchart LR
@@ -662,7 +662,7 @@ Tally missed and false flags on the same rows. Use Python or a spreadsheet if av
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=30#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/30)
 
 ```mermaid
 flowchart LR
@@ -684,7 +684,7 @@ Ask whether someone can request a review without an app. Read the exact appeal i
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=31#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/31)
 
 ```mermaid
 flowchart LR
@@ -706,7 +706,7 @@ Place claim, numbers, limit and next test in that order.
 
 The phone and in-person counter give residents two ways to reach the same queue. Staff can check a disputed delivery before it reaches the truck.
 
-[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=32#lesson-visuals)
+[Play the 3D GIF](art/unit-05.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/32)
 
 ```mermaid
 flowchart LR
@@ -728,7 +728,7 @@ Exchange otherwise anonymised records and ask a partner to repeat one step.
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=33#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/33)
 
 ```mermaid
 flowchart LR
@@ -750,7 +750,7 @@ Give each partner one new scenario and ask for the same calculation in a new set
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=34#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/34)
 
 ```mermaid
 flowchart LR
@@ -772,7 +772,7 @@ Present the rule and baseline. Answer one question about who would be affected b
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=35#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/35)
 
 ```mermaid
 flowchart LR
@@ -794,7 +794,7 @@ Use the timed Form 3 paper. Compare a corrected response with the marking criter
 
 The barrier marks a road closure. Trace when the rule would send the school van’s case to the dispatcher and ask what a missed closure would cost.
 
-[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-3&week=36#lesson-visuals)
+[Play the 3D GIF](art/unit-06.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-3/36)
 
 ```mermaid
 flowchart LR

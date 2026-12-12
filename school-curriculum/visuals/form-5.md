@@ -18,7 +18,7 @@ Read the arrows from left to right. The numbered stops in the 3D scene show the 
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=1#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/1)
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ Read locally reviewed Haiti and Guadeloupe classroom packs. Define an actual cal
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=2#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/2)
 
 ```mermaid
 flowchart LR
@@ -64,7 +64,7 @@ Fill TP, FP, FN and TN for six short calls. Explain each cell in full words.
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=3#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/3)
 
 ```mermaid
 flowchart LR
@@ -88,7 +88,7 @@ Find how many real callbacks are detected in both packs. Write the denominator u
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=4#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/4)
 
 ```mermaid
 flowchart LR
@@ -112,7 +112,7 @@ Calculate how many flags deserve a callback. Compare this with the recall result
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=5#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/5)
 
 ```mermaid
 flowchart LR
@@ -136,7 +136,7 @@ Calculate false positives divided by actual non-events. Compare time spent on al
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=6#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/6)
 
 ```mermaid
 flowchart LR
@@ -158,7 +158,7 @@ Compare pack recall with shared labels and counts. Note conditions that may diff
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=7#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/7)
 
 ```mermaid
 flowchart LR
@@ -180,7 +180,7 @@ Change one threshold in a classroom score set. Keep both original outcomes for c
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=8#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/8)
 
 ```mermaid
 flowchart LR
@@ -202,7 +202,7 @@ Use a group with no actual non-events and explain why its false-positive rate is
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=9#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/9)
 
 ```mermaid
 flowchart LR
@@ -224,7 +224,7 @@ Enter Pack A and Pack B and trace the formulas. Change a copy of one count in a 
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=10#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/10)
 
 ```mermaid
 flowchart LR
@@ -246,7 +246,7 @@ Compare two matched packs from a new local case. Obtain language review if examp
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=11#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/11)
 
 ```mermaid
 flowchart LR
@@ -268,7 +268,7 @@ Use the short quiz. Correct one swapped denominator and apply the method to new 
 
 Cross the actual urgency with the model flag. Staff need the counts behind each rate before they decide whose calls get missed.
 
-[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=12#lesson-visuals)
+[Play the 3D GIF](art/unit-10.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/12)
 
 ```mermaid
 flowchart LR
@@ -292,7 +292,7 @@ Assess an unseen confusion matrix and a short choice about allocating review tim
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=13#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/13)
 
 ```mermaid
 flowchart LR
@@ -314,7 +314,7 @@ Read a dated practice visitor notice from the Dominican Republic and Curaçao se
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=14#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/14)
 
 ```mermaid
 flowchart LR
@@ -336,7 +336,7 @@ Write the same intended questions in two locally reviewed versions. Include an a
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=15#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/15)
 
 ```mermaid
 flowchart LR
@@ -358,7 +358,7 @@ Classify prepared answers as correct, wrong, unsupported or properly referred.
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=16#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/16)
 
 ```mermaid
 flowchart LR
@@ -380,7 +380,7 @@ Set a response format with named fields and a source ID. Specify when to refer.
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=17#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/17)
 
 ```mermaid
 flowchart LR
@@ -402,7 +402,7 @@ Compare two prompts with the same notice and questions. Make only one change.
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=18#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/18)
 
 ```mermaid
 flowchart LR
@@ -424,7 +424,7 @@ Check whether a cited clause exists and states the answer. Compare a real line w
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=19#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/19)
 
 ```mermaid
 flowchart LR
@@ -446,7 +446,7 @@ Give prepared answers that admit uncertainty and others that guess. Score both u
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=20#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/20)
 
 ```mermaid
 flowchart LR
@@ -468,7 +468,7 @@ Have a local speaker verify names, idioms and the meaning of the output. Record 
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=21#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/21)
 
 ```mermaid
 flowchart LR
@@ -490,7 +490,7 @@ Remove identifiers before using a public tool. Run an offline option with suppli
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=22#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/22)
 
 ```mermaid
 flowchart LR
@@ -512,7 +512,7 @@ Count correct, wrong, unsupported and referred answers separately by language.
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=23#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/23)
 
 ```mermaid
 flowchart LR
@@ -534,7 +534,7 @@ Give a new source with one missing fact. Fix a misleading answer and rerun one p
 
 The two reply boards answer equivalent questions. Check both against the same source fact and record when a reply should refer to staff.
 
-[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=24#lesson-visuals)
+[Play the 3D GIF](art/unit-11.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/24)
 
 ```mermaid
 flowchart LR
@@ -558,7 +558,7 @@ Write an evidence-bound prompt, score a new bilingual item and justify the refer
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=25#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/25)
 
 ```mermaid
 flowchart LR
@@ -580,7 +580,7 @@ Use the Barbados tap log or another approved practice case. Define what the faci
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=26#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/26)
 
 ```mermaid
 flowchart LR
@@ -602,7 +602,7 @@ Record date, unit, source permission, gaps and groups on the project sheet.
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=27#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/27)
 
 ```mermaid
 flowchart LR
@@ -624,7 +624,7 @@ Score the manual rule on a reserved set. Record the expected reviewer workload.
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=28#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/28)
 
 ```mermaid
 flowchart LR
@@ -646,7 +646,7 @@ Fit a classroom rule or classifier with the training data and save the version.
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=29#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/29)
 
 ```mermaid
 flowchart LR
@@ -668,7 +668,7 @@ Lock its assignment and criteria before evaluating. Note how duplicated days wer
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=30#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/30)
 
 ```mermaid
 flowchart LR
@@ -690,7 +690,7 @@ Calculate recalls and review demand for both methods. Compare with the caretaker
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=31#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/31)
 
 ```mermaid
 flowchart LR
@@ -712,7 +712,7 @@ Find which days and conditions produce misses or false alerts. Note who should i
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=32#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/32)
 
 ```mermaid
 flowchart LR
@@ -734,7 +734,7 @@ Include aim, data source, evidence, recommendation and further test.
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=33#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/33)
 
 ```mermaid
 flowchart LR
@@ -756,7 +756,7 @@ Hand over a fresh copy of the inputs and instructions to a classmate. Ask them t
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=34#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/34)
 
 ```mermaid
 flowchart LR
@@ -778,7 +778,7 @@ Answer an unseen question about an error and a capacity limit. Keep the evidence
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=35#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/35)
 
 ```mermaid
 flowchart LR
@@ -800,7 +800,7 @@ Use the Form 5 sample paper and key. Correct one metric or test-design answer wi
 
 Use the meter records to set up a simple manual check and a candidate method. Score both on the same reserved period.
 
-[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-5&week=36#lesson-visuals)
+[Play the 3D GIF](art/unit-12.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-5/36)
 
 ```mermaid
 flowchart LR

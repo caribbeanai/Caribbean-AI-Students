@@ -18,7 +18,7 @@ Read the arrows from left to right. The numbered stops in the 3D scene show the 
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=1#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/1)
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ Choose one classroom logistics metric. State the event, numerator, denominator a
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=2#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/2)
 
 ```mermaid
 flowchart LR
@@ -62,7 +62,7 @@ Trace a Python loop, a simple ratio and a group-level record.
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=3#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/3)
 
 ```mermaid
 flowchart LR
@@ -84,7 +84,7 @@ Group practice trips by vessel and route. Explain which records may share condit
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=4#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/4)
 
 ```mermaid
 flowchart LR
@@ -106,7 +106,7 @@ Use four vessels with different found counts. Record each vessel and the pooled 
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=5#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/5)
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ Draw vessel cards with replacement and keep their whole counts. Repeat several t
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=6#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/6)
 
 ```mermaid
 flowchart LR
@@ -150,7 +150,7 @@ Use the Unit 19 notebook. Keep an agreed random seed when comparing class result
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=7#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/7)
 
 ```mermaid
 flowchart LR
@@ -172,7 +172,7 @@ Plot a histogram of the practice recall draws. Compare the centre, limits and so
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=8#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/8)
 
 ```mermaid
 flowchart LR
@@ -194,7 +194,7 @@ Run a second method on a suitable labelled classroom table. Examine what correla
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=9#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/9)
 
 ```mermaid
 flowchart LR
@@ -216,7 +216,7 @@ Remove one vessel on a copy and rerun. Give a reason for keeping the main result
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=10#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/10)
 
 ```mermaid
 flowchart LR
@@ -238,7 +238,7 @@ Use paper draws or a spreadsheet and retain the saved steps. Compare with notebo
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=11#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/11)
 
 ```mermaid
 flowchart LR
@@ -260,7 +260,7 @@ Correct one group-versus-trip error. Use a new vessel count from a different exa
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=12#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/12)
 
 ```mermaid
 flowchart LR
@@ -284,7 +284,7 @@ Assess a pooled estimate and a grouped draw with a new sample. Ask what the resu
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=13#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/13)
 
 ```mermaid
 flowchart LR
@@ -308,7 +308,7 @@ Write the trigger, review cadence, owner and fallback before seeing new counts.
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=14#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/14)
 
 ```mermaid
 flowchart LR
@@ -332,7 +332,7 @@ Calculate 6/10 and 5/8 recall. Apply the rule for two consecutive weeks below 70
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=15#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/15)
 
 ```mermaid
 flowchart LR
@@ -354,7 +354,7 @@ Give a week with zero actual events. Decide how to document it in the log and co
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=16#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/16)
 
 ```mermaid
 flowchart LR
@@ -376,7 +376,7 @@ Mark the new route as a separate population. Keep the manual route active withou
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=17#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/17)
 
 ```mermaid
 flowchart LR
@@ -398,7 +398,7 @@ Record the time for missed events, extra reviews and referrals in a practice led
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=18#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/18)
 
 ```mermaid
 flowchart LR
@@ -420,7 +420,7 @@ Keep the definitions fixed across two sites. Compare per-site results against a 
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=19#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/19)
 
 ```mermaid
 flowchart LR
@@ -442,7 +442,7 @@ Assign access to only the roles that need records. Test a route for a request to
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=20#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/20)
 
 ```mermaid
 flowchart LR
@@ -464,7 +464,7 @@ Use the project template to build a weekly log with counts, notes, actions and o
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=21#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/21)
 
 ```mermaid
 flowchart LR
@@ -486,7 +486,7 @@ Simulate a threshold crossing during a staffing shortage. Decide which service p
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=22#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/22)
 
 ```mermaid
 flowchart LR
@@ -508,7 +508,7 @@ Give a pilot lead a finding, evidence and next decision. Include why a pooled sc
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=23#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/23)
 
 ```mermaid
 flowchart LR
@@ -530,7 +530,7 @@ Swap a two-week log with a peer and apply their rule unaided. Correct one ambigu
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=24#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/24)
 
 ```mermaid
 flowchart LR
@@ -554,7 +554,7 @@ Use a new weekly log with one missing result and one changed route. Decide wheth
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=25#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/25)
 
 ```mermaid
 flowchart LR
@@ -576,7 +576,7 @@ Choose a simulated service supervisor and say what they can authorise.
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=26#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/26)
 
 ```mermaid
 flowchart LR
@@ -598,7 +598,7 @@ Define event label, timing, grouping, baseline and a fresh holdout. Freeze the p
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=27#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/27)
 
 ```mermaid
 flowchart LR
@@ -620,7 +620,7 @@ Use practice records for a day and night sample. Document dates, sites and unava
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=28#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/28)
 
 ```mermaid
 flowchart LR
@@ -642,7 +642,7 @@ Report a metric by site and period with its denominator. Note which weeks do not
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=29#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/29)
 
 ```mermaid
 flowchart LR
@@ -664,7 +664,7 @@ Generate a grouped uncertainty range with an agreed seed. Discuss dependence and
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=30#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/30)
 
 ```mermaid
 flowchart LR
@@ -686,7 +686,7 @@ Draft a test plan for new locations or language groups without evidence. Schedul
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=31#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/31)
 
 ```mermaid
 flowchart LR
@@ -708,7 +708,7 @@ Write trigger, owner, action, delay cost and service fallback. Assign an accessi
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=32#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/32)
 
 ```mermaid
 flowchart LR
@@ -730,7 +730,7 @@ Give another group a changed weekly count and ask them to apply your agreement.
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=33#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/33)
 
 ```mermaid
 flowchart LR
@@ -752,7 +752,7 @@ Share frozen inputs, code or formulas and a fresh example with another learner.
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=34#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/34)
 
 ```mermaid
 flowchart LR
@@ -774,7 +774,7 @@ Present the weakest evidence first. Decide to keep, revise or stop within the ag
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=35#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/35)
 
 ```mermaid
 flowchart LR
@@ -796,7 +796,7 @@ Sit the optional extension paper and retry one question with a new group or week
 
 Repeated trips from the same vessel travel together in the resample. Check the weekly denominator before deciding whether the review rule has been met.
 
-[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=beyond-cape&week=36#lesson-visuals)
+[Play the 3D GIF](art/unit-19.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/beyond-cape/36)
 
 ```mermaid
 flowchart LR

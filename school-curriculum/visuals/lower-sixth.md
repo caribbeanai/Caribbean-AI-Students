@@ -18,7 +18,7 @@ Read the arrows from left to right. The numbered stops in the 3D scene show the 
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=1#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/1)
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ Map a regional ferry problem from passenger request to supervisor decision. Sepa
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=2#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/2)
 
 ```mermaid
 flowchart LR
@@ -62,7 +62,7 @@ Use five stops from a practice map, with distances on the edges. Compare the fir
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=3#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/3)
 
 ```mermaid
 flowchart LR
@@ -84,7 +84,7 @@ Sort a set of trips with reference delay labels, then group trips without them b
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=4#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/4)
 
 ```mermaid
 flowchart LR
@@ -108,7 +108,7 @@ Multiply inputs by weights, add the bias and apply ReLU. Run one negative and on
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=5#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/5)
 
 ```mermaid
 flowchart LR
@@ -132,7 +132,7 @@ Use the supplied diagram and compute h1 and h2. Explain what each line in the no
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=6#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/6)
 
 ```mermaid
 flowchart LR
@@ -154,7 +154,7 @@ Compare a raw queue score with labelled outcomes. Describe what would be needed 
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=7#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/7)
 
 ```mermaid
 flowchart LR
@@ -176,7 +176,7 @@ Decide which queue scores should go to a supervisor. Trace the equality case wit
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=8#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/8)
 
 ```mermaid
 flowchart LR
@@ -198,7 +198,7 @@ Add a poor-weather practice batch. Consider whether the first model saw equivale
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=9#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/9)
 
 ```mermaid
 flowchart LR
@@ -220,7 +220,7 @@ Draw a separate branch for a source-bound passenger message. Include evidence, m
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=10#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/10)
 
 ```mermaid
 flowchart LR
@@ -242,7 +242,7 @@ Combine a route graph, numeric prediction and source-based reply with labelled b
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=11#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/11)
 
 ```mermaid
 flowchart LR
@@ -264,7 +264,7 @@ Work a new hidden layer on paper after feedback. Compare its output with an exec
 
 The route links show how stops connect. Follow data into the model, then follow its score to the person who reviews the route choice.
 
-[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=12#lesson-visuals)
+[Play the 3D GIF](art/unit-13.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/12)
 
 ```mermaid
 flowchart LR
@@ -288,7 +288,7 @@ Present a fresh routing and neural-network exercise. Ask where the person takes 
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=13#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/13)
 
 ```mermaid
 flowchart LR
@@ -310,7 +310,7 @@ Use the Cayman Islands practice counts. Write expected events among all trips be
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=14#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/14)
 
 ```mermaid
 flowchart LR
@@ -332,7 +332,7 @@ Build a confusion matrix from the total event and flag counts. Check cells sum t
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=15#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/15)
 
 ```mermaid
 flowchart LR
@@ -354,7 +354,7 @@ Calculate event given flag and flag given event using the same counts. Explain t
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=16#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/16)
 
 ```mermaid
 flowchart LR
@@ -376,7 +376,7 @@ Simulate the same recall at a lower base rate. Compare how many flags are true a
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=17#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/17)
 
 ```mermaid
 flowchart LR
@@ -400,7 +400,7 @@ Use the printed Wilson formula with p, n and z on a four-out-of-five example.
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=18#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/18)
 
 ```mermaid
 flowchart LR
@@ -422,7 +422,7 @@ Calculate Wilson limits for four out of five and 40 out of 50. Compare width and
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=19#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/19)
 
 ```mermaid
 flowchart LR
@@ -444,7 +444,7 @@ Trace the intermediate terms in the Wilson tab. Try a missing event count and a 
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=20#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/20)
 
 ```mermaid
 flowchart LR
@@ -466,7 +466,7 @@ Group vessel examples by identifier. Ask which trips share conditions and how th
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=21#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/21)
 
 ```mermaid
 flowchart LR
@@ -488,7 +488,7 @@ Compare two practice sites with different counts and rates. Preserve the distinc
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=22#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/22)
 
 ```mermaid
 flowchart LR
@@ -510,7 +510,7 @@ Give a short evidence note with base rate, precision and the uncertainty around 
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=23#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/23)
 
 ```mermaid
 flowchart LR
@@ -532,7 +532,7 @@ Correct one conditional probability and one interval result. Try a fresh rare-ev
 
 A buoy can send a score to an alert rule. Count actual events and issued alerts separately to see why precision and recall can differ.
 
-[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=24#lesson-visuals)
+[Play the 3D GIF](art/unit-14.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/24)
 
 ```mermaid
 flowchart LR
@@ -556,7 +556,7 @@ Use an unseen marine monitoring exercise with a small group. Ask for a metric, i
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=25#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/25)
 
 ```mermaid
 flowchart LR
@@ -580,7 +580,7 @@ Label three sample envelopes and decide which can change a model setting.
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=26#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/26)
 
 ```mermaid
 flowchart LR
@@ -602,7 +602,7 @@ Sort candidate fields into before and after a decision. Group related rows befor
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=27#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/27)
 
 ```mermaid
 flowchart LR
@@ -624,7 +624,7 @@ Calculate validation results at 6 and 8 and apply the stated tie rule.
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=28#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/28)
 
 ```mermaid
 flowchart LR
@@ -646,7 +646,7 @@ Record the selected threshold and code version. Ask another pupil to keep the re
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=29#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/29)
 
 ```mermaid
 flowchart LR
@@ -668,7 +668,7 @@ Score the separate river site. Keep the original threshold and report misses and
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=30#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/30)
 
 ```mermaid
 flowchart LR
@@ -690,7 +690,7 @@ Compare features by period and site. Propose a reason for the shift that can be 
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=31#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/31)
 
 ```mermaid
 flowchart LR
@@ -712,7 +712,7 @@ Build two folds by route. Explain what crosses between train and validation and 
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=32#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/32)
 
 ```mermaid
 flowchart LR
@@ -734,7 +734,7 @@ Score the manual method on exactly the held-out rows. State which report can be 
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=33#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/33)
 
 ```mermaid
 flowchart LR
@@ -756,7 +756,7 @@ Choose a different local river or route with a comparable event label. Register 
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=34#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/34)
 
 ```mermaid
 flowchart LR
@@ -778,7 +778,7 @@ Hand another pupil the evaluation files. Ask them to explain one missed event an
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=35#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/35)
 
 ```mermaid
 flowchart LR
@@ -800,7 +800,7 @@ Sit the lower sixth paper. Redo one uncertainty or evaluation question with diff
 
 The coloured trays keep related trips together. Choose the rule using validation results while the test tray stays closed.
 
-[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=lower-sixth&week=36#lesson-visuals)
+[Play the 3D GIF](art/unit-15.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/lower-sixth/36)
 
 ```mermaid
 flowchart LR

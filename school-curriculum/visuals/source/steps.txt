@@ -2,7 +2,7 @@
 Published departure | Record actual arrival | Mark the observed delay
 Read visibility card | Apply the written rule | Send uncertain case for review
 Put trip delays on cards | Average earlier delays | Estimate the next delay
-Turing (1950) and Dartmouth (1956) | MYCIN in the 1970s | Transformer paper (2017)
+Turing’s paper (1950) | Dartmouth proposal (1955) | MYCIN begins (1972) | Transformer paper (2017)
 Read the gate rule | Find the closed gate | Ask who can make an exception
 Give Python a delay | Follow if or else | Write the branch taken
 Find the unknown visibility | Hand the case to the checker | Verify before giving advice
@@ -126,7 +126,7 @@ Pair rain and river readings | Match the same site and period | Record paired ob
 Locate each gap | Record its known reason | Track which rows can be compared
 Sort observations | Find the median | Describe the spread with units
 Put one variable on each axis | Plot one point per matched row | Describe the visible pattern
-Connect rain to river height | Connect rain to pump use | Identify the shared influence
+Rain can raise river height | Rain can increase pumping | Check for a shared cause
 Agree a common window | Match records in that window | Count pairs after matching
 Load the CSV | Preserve blanks and units | Check the row count before plotting
 State the question | Choose axes and a suitable scale | Check that the chart answers it
@@ -234,7 +234,7 @@ Use a second service case | Compare labels and affected groups | Decide which au
 Inspect the new review log | Locate one failure point | Write and test a revised rule
 Audit the fresh cases | Explain a metric and an appeal | Justify who may pause use
 Split an input into tokens | Show what the context includes | Mark where meaning depends on neighbours
-Use the query for comparison | Score the keys | Weight the values
+Compare the query with each key | Normalise the scores | Weight and sum the values
 Exponentiate each score | Divide by the sum | Check weights add to one
 Run the attention cell | Check the shape of the result | Compare with the small hand example
 Separate the attention pattern from evidence | Check the claim against the source | State what the output alone cannot prove

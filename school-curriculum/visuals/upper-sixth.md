@@ -18,7 +18,7 @@ Read the arrows from left to right. The numbered stops in the 3D scene show the 
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=1#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/1)
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ Map a practice energy-query queue from first contact to decision. Locate the rev
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=2#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/2)
 
 ```mermaid
 flowchart LR
@@ -62,7 +62,7 @@ Use only categories needed for the audit. Document who assigned event labels and
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=3#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/3)
 
 ```mermaid
 flowchart LR
@@ -84,7 +84,7 @@ Compute flags divided by all cases for two groups. Mark where equal rates hide a
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=4#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/4)
 
 ```mermaid
 flowchart LR
@@ -106,7 +106,7 @@ Use the full counts to report recall and false-positive rates. Explain who waits
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=5#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/5)
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ Compare an urgent queue and a low-risk service. Explain why the priority metric 
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=6#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/6)
 
 ```mermaid
 flowchart LR
@@ -150,7 +150,7 @@ Run two classroom thresholds with fixed labels. Track six extra checks and expec
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=7#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/7)
 
 ```mermaid
 flowchart LR
@@ -174,7 +174,7 @@ Play a request, correction and reply with a second pupil. Give a usable offline 
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=8#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/8)
 
 ```mermaid
 flowchart LR
@@ -196,7 +196,7 @@ Record trigger, owner, action and review time for a potential wrong flag.
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=9#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/9)
 
 ```mermaid
 flowchart LR
@@ -218,7 +218,7 @@ Give a simulated error spike and identify whether a review starts. Preserve fall
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=10#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/10)
 
 ```mermaid
 flowchart LR
@@ -240,7 +240,7 @@ Compare Panama and Trinidad and Tobago practice routes. Audit shifts, languages 
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=11#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/11)
 
 ```mermaid
 flowchart LR
@@ -262,7 +262,7 @@ Revise a metric and an appeal step using a fresh service log. Run the Unit 16 qu
 
 The customer receives a decision. Check who bears the errors and trace how staff can correct a decision after an appeal.
 
-[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=12#lesson-visuals)
+[Play the 3D GIF](art/unit-16.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/12)
 
 ```mermaid
 flowchart LR
@@ -286,7 +286,7 @@ Use an unseen group comparison and ask for a decision and a short appeal rule.
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=13#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/13)
 
 ```mermaid
 flowchart LR
@@ -308,11 +308,11 @@ Break a short practice ferry notice into words and punctuation as a classroom to
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=14#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/14)
 
 ```mermaid
 flowchart LR
-    A["Use the query for comparison"] ~~~ B["Score the keys"] ~~~ C["Weight the values"]
+    A["Compare the query with each key"] --> B["Normalise the scores"] --> C["Weight and sum the values"]
 ```
 
 Use the Unit 17 diagram and label what gets compared versus what gets combined.
@@ -332,7 +332,7 @@ Use the Unit 17 diagram and label what gets compared versus what gets combined.
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=15#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/15)
 
 ```mermaid
 flowchart LR
@@ -356,7 +356,7 @@ Exponentiate 0 and ln(3) then divide by their sum. Compare with equal scores.
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=16#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/16)
 
 ```mermaid
 flowchart LR
@@ -378,7 +378,7 @@ Use the notebook to match the hand calculation. Explain why the code subtracts a
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=17#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/17)
 
 ```mermaid
 flowchart LR
@@ -400,7 +400,7 @@ Distinguish a toy attention head from a full system. Audit one generated reply a
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=18#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/18)
 
 ```mermaid
 flowchart LR
@@ -422,7 +422,7 @@ Read the English and Spanish notices. Verify the time, pier and missing fare. Dr
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=19#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/19)
 
 ```mermaid
 flowchart LR
@@ -446,7 +446,7 @@ Set correct, wrong, unsupported and properly referred outcomes before running th
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=20#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/20)
 
 ```mermaid
 flowchart LR
@@ -468,7 +468,7 @@ Evaluate two practice scores against a shared release threshold. Include a wrong
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=21#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/21)
 
 ```mermaid
 flowchart LR
@@ -492,7 +492,7 @@ Use a different type of regional notice. Include matching evidence and two absen
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=22#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/22)
 
 ```mermaid
 flowchart LR
@@ -514,7 +514,7 @@ Write a short evidence report with accuracy by language and reasons for unresolv
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=23#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/23)
 
 ```mermaid
 flowchart LR
@@ -536,7 +536,7 @@ Rephrase a matched question after peer review. Recheck the method on a new two-t
 
 The token blocks feed a model layer. Follow the output to the dated notice to check a generated claim before it reaches a visitor.
 
-[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=24#lesson-visuals)
+[Play the 3D GIF](art/unit-17.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/24)
 
 ```mermaid
 flowchart LR
@@ -560,7 +560,7 @@ Compute a small attention result, then score an unfamiliar bilingual pair of ans
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=25#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/25)
 
 ```mermaid
 flowchart LR
@@ -582,7 +582,7 @@ Choose a problem from a school-approved regional setting. Name the person who ca
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=26#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/26)
 
 ```mermaid
 flowchart LR
@@ -604,7 +604,7 @@ Document fields, units, source rights, sampling and subgroups. Keep names and re
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=27#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/27)
 
 ```mermaid
 flowchart LR
@@ -626,7 +626,7 @@ Trace a manual or simple trained baseline on the planned sample. Agree on capaci
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=28#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/28)
 
 ```mermaid
 flowchart LR
@@ -648,7 +648,7 @@ Choose training, validation and independent test groups. Record who held the res
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=29#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/29)
 
 ```mermaid
 flowchart LR
@@ -670,7 +670,7 @@ Score the baseline and prototype for the same held-out cases. Compare site and s
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=30#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/30)
 
 ```mermaid
 flowchart LR
@@ -692,7 +692,7 @@ Inspect the overnight example where pooled performance hides harm. Explain what 
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=31#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/31)
 
 ```mermaid
 flowchart LR
@@ -714,7 +714,7 @@ Record intended use, exclusions, test results, limits and who owns review. Link 
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=32#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/32)
 
 ```mermaid
 flowchart LR
@@ -736,7 +736,7 @@ Rehearse the pilot review with a normal and a threshold-crossing batch. Check th
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=33#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/33)
 
 ```mermaid
 flowchart LR
@@ -758,7 +758,7 @@ Give a partner the notebook, inputs, labels and an unused small example. Ask the
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=34#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/34)
 
 ```mermaid
 flowchart LR
@@ -780,7 +780,7 @@ Present the weakest result first. Answer one challenge about fairness, uncertain
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=35#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/35)
 
 ```mermaid
 flowchart LR
@@ -802,7 +802,7 @@ Sit the upper sixth paper, then improve a short question on review or bilingual 
 
 Keep the baseline and model results side by side. The switch represents the agreement to fall back to the manual process if the trial crosses its stop condition.
 
-[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=upper-sixth&week=36#lesson-visuals)
+[Play the 3D GIF](art/unit-18.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/upper-sixth/36)
 
 ```mermaid
 flowchart LR

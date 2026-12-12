@@ -18,7 +18,7 @@ Read the arrows from left to right. The numbered stops in the 3D scene show the 
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=1#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/1)
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ Read a port timetable and sort actual arrival records. Circle the value that cha
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=2#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/2)
 
 ```mermaid
 flowchart LR
@@ -62,7 +62,7 @@ Give pairs visibility and radar cards. Follow a written rule to decide which tri
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=3#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/3)
 
 ```mermaid
 flowchart LR
@@ -84,11 +84,11 @@ Write six delay values on cards. Move one card into the training pile and calcul
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=4#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/4)
 
 ```mermaid
 flowchart LR
-    A["Turing (1950) and Dartmouth (1956)"] --> B["MYCIN in the 1970s"] --> C["Transformer paper (2017)"]
+    A["Turing’s paper (1950)"] --> B["Dartmouth proposal (1955)"] --> C["MYCIN begins (1972)"] --> D["Transformer paper (2017)"]
 ```
 
 Read teacher-selected excerpts, then order cards for Turing, Dartmouth, MYCIN and the transformer paper.
@@ -106,7 +106,7 @@ Read teacher-selected excerpts, then order cards for Turing, Dartmouth, MYCIN an
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=5#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/5)
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ Use a simulated Antigua ferry with a closed gate. Decide what a fixed rule does 
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=6#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/6)
 
 ```mermaid
 flowchart LR
@@ -150,7 +150,7 @@ Type if, else and two delay values in the Unit 1 notebook; trace the same exampl
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=7#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/7)
 
 ```mermaid
 flowchart LR
@@ -172,7 +172,7 @@ Pairs play dispatcher and checker. Give the checker a case with visibility unkno
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=8#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/8)
 
 ```mermaid
 flowchart LR
@@ -194,7 +194,7 @@ Compare a timetable, a rule and a fitted delay estimate on the same ferry journe
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=9#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/9)
 
 ```mermaid
 flowchart LR
@@ -216,7 +216,7 @@ Insert one late trip that changes the estimate. Show how an average responded wi
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=10#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/10)
 
 ```mermaid
 flowchart LR
@@ -238,7 +238,7 @@ Adapt the same three cards to Belize cargo handling. Have a partner trace the ru
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=11#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/11)
 
 ```mermaid
 flowchart LR
@@ -260,7 +260,7 @@ Complete a short Unit 1 quiz. Swap only the worked example and repeat the step t
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=12#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/12)
 
 ```mermaid
 flowchart LR
@@ -284,7 +284,7 @@ Give a different timetable and three new records. Ask pupils to make and justify
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=13#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/13)
 
 ```mermaid
 flowchart LR
@@ -306,7 +306,7 @@ Mark the date, place and unit on a Dominica practice gauge sheet.
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=14#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/14)
 
 ```mermaid
 flowchart LR
@@ -330,7 +330,7 @@ Sort cards into measured zero, measured rain and unknown. Explain why two empty 
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=15#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/15)
 
 ```mermaid
 flowchart LR
@@ -352,7 +352,7 @@ Line up readings from smallest to largest. Find the middle for odd and even coun
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=16#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/16)
 
 ```mermaid
 flowchart LR
@@ -376,7 +376,7 @@ Use the total and observed count on the rainfall CSV. Compare with a mistaken co
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=17#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/17)
 
 ```mermaid
 flowchart LR
@@ -398,7 +398,7 @@ Put days on the horizontal axis and rain in mm on the vertical. Mark a measured 
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=18#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/18)
 
 ```mermaid
 flowchart LR
@@ -420,7 +420,7 @@ Run the Unit 2 notebook. Add a new cell for a changed reading.
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=19#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/19)
 
 ```mermaid
 flowchart LR
@@ -442,7 +442,7 @@ Compare a cut-off vertical scale with a scale starting at zero.
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=20#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/20)
 
 ```mermaid
 flowchart LR
@@ -464,7 +464,7 @@ Contrast a coastal sample with a hillside that has no gauge.
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=21#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/21)
 
 ```mermaid
 flowchart LR
@@ -486,7 +486,7 @@ Copy practice rows into a spreadsheet without replacing empty cells with zero.
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=22#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/22)
 
 ```mermaid
 flowchart LR
@@ -508,7 +508,7 @@ Write to a grower about what the chart shows and what to measure next, using pra
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=23#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/23)
 
 ```mermaid
 flowchart LR
@@ -530,7 +530,7 @@ Redo one plot or calculation from the term, then repeat it on a different set of
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=24#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/24)
 
 ```mermaid
 flowchart LR
@@ -554,7 +554,7 @@ Read a new five-row gauge table. Draw the graph and explain a missing reading to
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=25#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/25)
 
 ```mermaid
 flowchart LR
@@ -576,7 +576,7 @@ Choose a simulated notice or queue a teacher could review. Draw who sees the ans
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=26#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/26)
 
 ```mermaid
 flowchart LR
@@ -598,7 +598,7 @@ Choose a period, measurement unit and two groups or places. Use the regional cas
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=27#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/27)
 
 ```mermaid
 flowchart LR
@@ -620,7 +620,7 @@ Use teacher-provided records or create six rows with one gap. Label which record
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=28#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/28)
 
 ```mermaid
 flowchart LR
@@ -642,7 +642,7 @@ Describe a simple rule for estimating or classifying. Mark the data the rule rea
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=29#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/29)
 
 ```mermaid
 flowchart LR
@@ -664,7 +664,7 @@ Make a chart and a short caption using only the evidence you gathered.
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=30#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/30)
 
 ```mermaid
 flowchart LR
@@ -686,7 +686,7 @@ Open a teacher-supplied surprise case. Record the result before editing any rule
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=31#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/31)
 
 ```mermaid
 flowchart LR
@@ -708,7 +708,7 @@ Ask a classmate to name an unmeasured area or condition. Add a note to the chart
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=32#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/32)
 
 ```mermaid
 flowchart LR
@@ -730,7 +730,7 @@ Arrange the question, rule, graph and one correction in reading order.
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=33#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/33)
 
 ```mermaid
 flowchart LR
@@ -752,7 +752,7 @@ Explain the graph to a partner who has not seen the table. Ask them to repeat wh
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=34#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/34)
 
 ```mermaid
 flowchart LR
@@ -774,7 +774,7 @@ Give each pupil an unseen row to trace in a short oral or written defence.
 
 Find the ferry, the pile of trip records and the dispatcher’s desk. Earlier delays can shape the estimate for the next trip. The printed timetable stays fixed.
 
-[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=35#lesson-visuals)
+[Play the 3D GIF](art/unit-01.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/35)
 
 ```mermaid
 flowchart LR
@@ -796,7 +796,7 @@ Use the Form 1 paper. Reteach the item types missed most often after marking.
 
 The gauge feeds a record sheet and the measured rows feed the plot. A blank row leaves a gap. A measured zero belongs on the plot.
 
-[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-1&week=36#lesson-visuals)
+[Play the 3D GIF](art/unit-02.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-1/36)
 
 ```mermaid
 flowchart LR

@@ -6,7 +6,7 @@ Choose your form and week. Each week pairs a regional 3D scene with a line diagr
 
 ![Two pupils take weather readings beside a block-built Caribbean harbour.](visuals/art/caribbean-field-trip.webp)
 
-[Open the lesson reader](https://caribbeanaiassociation.com/high-school-ai-curriculum#lesson-visuals)
+[Open the online courses](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses) · [Opening lessons](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/start) · [Maths and statistics bridge](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/maths)
 
 | Form | Weekly diagrams and GIFs | Printable PDF |
 |---|---|---|
@@ -19,6 +19,6 @@ Choose your form and week. Each week pairs a regional 3D scene with a line diagr
 | Upper sixth | [Weeks 1 to 36](visuals/upper-sixth.md) | [Download](visuals/upper-sixth.pdf) |
 | Beyond CAPE | [Weeks 1 to 36](visuals/beyond-cape.md) | [Download](visuals/beyond-cape.pdf) |
 
-Before a lesson, cover the last box and ask pupils what should happen next. For a replay on the curriculum page, use **Play 3D scene**. Use the PDF or still image when motion is distracting or you are offline.
+Before a lesson, cover the last box and ask pupils what should happen next. In the online lesson, choose **Play walkthrough** or move through the model one step at a time. Use the PDF or the still image for work away from a screen.
 
 The harbour study is an original generated illustration. The 3D scenes and animations are original classroom models rendered from [editable scene definitions](visuals/source/scenes.py). The [weekly diagram labels](visuals/source/steps.txt) follow the existing 36-week plans.

@@ -18,7 +18,7 @@ Read the arrows from left to right. The numbered stops in the 3D scene show the 
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=1#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/1)
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,7 @@ Compare a paper fruit picture under two lights. List what changes in the picture
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=2#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/2)
 
 ```mermaid
 flowchart LR
@@ -62,7 +62,7 @@ Name a brightness score and a teacher-assigned clean or marked label for four ca
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=3#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/3)
 
 ```mermaid
 flowchart LR
@@ -84,7 +84,7 @@ Apply a rule that flags at or below 40. Ask what happens at 39, 40 and 41.
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=4#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/4)
 
 ```mermaid
 flowchart LR
@@ -106,7 +106,7 @@ Seal four new photos before setting the threshold. Explain why to a pupil who wa
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=5#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/5)
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ Use the Unit 3 notebook or trace paper cards. Record predictions on the same row
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=6#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/6)
 
 ```mermaid
 flowchart LR
@@ -150,7 +150,7 @@ Describe who acts when clean fruit is flagged and when a mark is missed.
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=7#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/7)
 
 ```mermaid
 flowchart LR
@@ -172,7 +172,7 @@ Test a clean card under a different light. Ask the checker to compare the featur
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=8#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/8)
 
 ```mermaid
 flowchart LR
@@ -194,7 +194,7 @@ Check whether shifting the light or the threshold caused an outcome to change.
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=9#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/9)
 
 ```mermaid
 flowchart LR
@@ -216,7 +216,7 @@ Make a two-bar chart of correct and incorrect decisions under each condition.
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=10#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/10)
 
 ```mermaid
 flowchart LR
@@ -238,7 +238,7 @@ Compare four cards with four hundred records from different shifts.
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=11#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/11)
 
 ```mermaid
 flowchart LR
@@ -260,7 +260,7 @@ Correct one rule trace and repeat it with new scores at the boundary.
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=12#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/12)
 
 ```mermaid
 flowchart LR
@@ -284,7 +284,7 @@ Give a fresh four-row sensor test and ask each pupil to find a false flag and mi
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=13#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/13)
 
 ```mermaid
 flowchart LR
@@ -306,7 +306,7 @@ Underline the departure, gate, and referral on Jamaica practice notice J17.
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=14#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/14)
 
 ```mermaid
 flowchart LR
@@ -328,7 +328,7 @@ Compare two prepared replies. For each claim mark right, wrong or absent from th
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=15#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/15)
 
 ```mermaid
 flowchart LR
@@ -352,7 +352,7 @@ Write a prompt that tells the system to use J17 only, give two lines and refer u
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=16#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/16)
 
 ```mermaid
 flowchart LR
@@ -376,7 +376,7 @@ Ask for guaranteed accessible seats. Record what J17 actually says.
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=17#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/17)
 
 ```mermaid
 flowchart LR
@@ -398,7 +398,7 @@ Compare two notices with different dates and times. Say which one applies to a g
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=18#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/18)
 
 ```mermaid
 flowchart LR
@@ -420,7 +420,7 @@ Run the Unit 4 checking notebook or mark a paper copy of its dictionary.
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=19#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/19)
 
 ```mermaid
 flowchart LR
@@ -442,7 +442,7 @@ Work with parallel notices checked by an adult. Match a time, a place and one mi
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=20#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/20)
 
 ```mermaid
 flowchart LR
@@ -464,7 +464,7 @@ Keep the notice and questions fixed. Give one group a broad prompt and the other
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=21#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/21)
 
 ```mermaid
 flowchart LR
@@ -486,7 +486,7 @@ Cross out names and photos in a practice request. Use a public service notice fo
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=22#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/22)
 
 ```mermaid
 flowchart LR
@@ -508,7 +508,7 @@ Write what the learner used, checked and corrected from J17.
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=23#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/23)
 
 ```mermaid
 flowchart LR
@@ -530,7 +530,7 @@ Review a mistaken answer against a new notice. Change the prompt instruction tha
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=24#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/24)
 
 ```mermaid
 flowchart LR
@@ -554,7 +554,7 @@ Hand out a source with an intentionally absent detail. Score a prompt, a correct
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=25#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/25)
 
 ```mermaid
 flowchart LR
@@ -576,7 +576,7 @@ Pick a produce inspection, equipment check or school queue and draw its input an
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=26#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/26)
 
 ```mermaid
 flowchart LR
@@ -598,7 +598,7 @@ Use two observable features to write practice examples and a reference label.
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=27#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/27)
 
 ```mermaid
 flowchart LR
@@ -620,7 +620,7 @@ State the threshold and what you do at equality. Compare it with the teacher's m
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=28#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/28)
 
 ```mermaid
 flowchart LR
@@ -642,7 +642,7 @@ Create a dated classroom notice that says who handles follow-up and omits one fa
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=29#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/29)
 
 ```mermaid
 flowchart LR
@@ -664,7 +664,7 @@ Open the four cards. Mark false flags and missed cases separately.
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=30#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/30)
 
 ```mermaid
 flowchart LR
@@ -686,7 +686,7 @@ Use a prompt or your own writing to describe a result from the prepared record.
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=31#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/31)
 
 ```mermaid
 flowchart LR
@@ -708,7 +708,7 @@ Give a classmate a translation or plain-language version to verify.
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=32#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/32)
 
 ```mermaid
 flowchart LR
@@ -730,7 +730,7 @@ Shift lighting or add a new rule card and compare the outcome in a fresh batch.
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=33#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/33)
 
 ```mermaid
 flowchart LR
@@ -752,7 +752,7 @@ Put the question, result, verified source and adult review route on one page.
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=34#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/34)
 
 ```mermaid
 flowchart LR
@@ -774,7 +774,7 @@ Show a fresh case at the end of the explanation. Let a peer find one issue and c
 
 Start at the noticeboard. Bring the draft to the desk and check its details against the source before a member of staff shares it.
 
-[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=35#lesson-visuals)
+[Play the 3D GIF](art/unit-04.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/35)
 
 ```mermaid
 flowchart LR
@@ -796,7 +796,7 @@ Use the Form 2 timed paper and rework one question after feedback.
 
 Follow the fruit from the crate past the camera to the sorting tray. Changing the light can change the reading while the fruit stays the same.
 
-[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum?form=form-2&week=36#lesson-visuals)
+[Play the 3D GIF](art/unit-03.gif) · [Open this week on the curriculum page](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses/form-2/36)
 
 ```mermaid
 flowchart LR
