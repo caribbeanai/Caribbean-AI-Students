@@ -1,5 +1,7 @@
 # 🌴 Caribbean AI Academy — A Free AI & Machine Learning Curriculum
 
+**Teaching the school curriculum?** [Open the Caribbean AI Association school edition](./school-curriculum/README.md) for individual form guides, lecture notes, assessments, printable workbooks and Python notebooks. Curriculum developed by Adrian Dunkley.
+
 ### *"From di Caribbean, fi di Caribbean, building di future."*
 
 ---
