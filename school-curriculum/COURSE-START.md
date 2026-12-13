@@ -11,6 +11,8 @@ Begin with a short prediction pupils can see. Use the online model or draw the s
 
 For Forms 1 to 3, let pupils point, sort and explain in pairs before they write. In Forms 4 and 5, vary one condition and ask how you would test it. In sixth form and beyond, ask pupils what evidence would justify changing a decision and who should review that evidence.
 
+[Play the opening games and use the teacher prompts](COURSE-GAMES.md#opening-lessons).
+
 ## Maths when the lesson calls for it
 
 Use the example on paper first. Each short bridge lesson defines the terms, works a calculation and gives pupils one question to try.

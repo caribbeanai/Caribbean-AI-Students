@@ -12,7 +12,7 @@ Teachers get a full year for each form. Pupils work through examples, check thei
 
 The course is a Caribbean AI Association consultation proposal. Schools can use it as an elective, within a subject or in a supervised club. Formal credit and school-based assessment follow the rules of the relevant authority. The [public syllabus](https://caribbeanaiassociation.com/high-school-ai-curriculum) has English, Spanish, Brazilian Portuguese and French editions. The teaching pack is in English. Use the [local adaptation guide](TEACHING.md#adapt-the-material-locally) to prepare another classroom language.
 
-[How to start teaching](COURSE-START.md) · [Open the course pages](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses) · [Illustrated lessons and printable visual guides](VISUALS.md)
+[How to start teaching](COURSE-START.md) · [Open the course pages](https://caribbeanaiassociation.com/high-school-ai-curriculum/courses) · [Illustrated lessons and printable visual guides](VISUALS.md) · [Course games and teacher prompts](COURSE-GAMES.md)
 
 ## Forms
 
